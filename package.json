@@ -1,0 +1,49 @@
+{
+  "name": "@openlibsdev/logo-maker",
+  "version": "1.0.0",
+  "description": "Logo editor engine on Fabric.js: text, curved text, shapes, 200 000+ icons, templates, gradients and patterns, layers, undo, export to SVG, PNG, PDF and ZIP with all sizes.",
+  "type": "module",
+  "main": "./src/logo-maker.js",
+  "module": "./src/logo-maker.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/logo-maker.js"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "openlibs",
+    "esm",
+    "browser",
+    "logo",
+    "maker"
+  ],
+  "license": "MIT",
+  "author": "OpenLibsDev",
+  "homepage": "https://openlibs.dev/en/app/logo-maker/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenLibsDev/logo-maker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OpenLibsDev/logo-maker/issues"
+  },
+  "dependencies": {
+    "@openlibsdev/font-forge": "^1.0.0",
+    "@openlibsdev/image-forge": "^1.0.0",
+    "fabric": "^5.3.0",
+    "iconify-icon": "^2.1.0",
+    "jszip": "^3.10.1"
+  }
+}

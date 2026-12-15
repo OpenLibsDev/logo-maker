@@ -207,8 +207,8 @@ function areaWidth(){ return container ? Math.round(container.getBoundingClientR
 
 /* ============ ADDING OBJECTS ============ */
 function fitTextWidth(o){ const maxW = W * 0.80; if(o.width && o.width * (o.scaleX||1) > maxW){ o.scaleToWidth(maxW); } o.setCoords(); return o; }
-function addHeading(){ return add(fitTextWidth(new fabric.IText(tr('def_logo'), { ...center(), fontFamily:'Zakon Text', fontWeight:700, fontSize:48, fill:'#3b82f6', textAlign:'center' }))); }
-function addText(){ return add(fitTextWidth(new fabric.IText(tr('def_slogan'), { ...center(), fontFamily:'Zakon Text', fontSize:24, fill:'#94a3b8', textAlign:'center' }))); }
+function addHeading(){ return add(fitTextWidth(new fabric.IText(tr('def_logo'), { ...center(), fontFamily:FontForge.DEFAULT_FAMILY, fontWeight:700, fontSize:48, fill:'#3b82f6', textAlign:'center' }))); }
+function addText(){ return add(fitTextWidth(new fabric.IText(tr('def_slogan'), { ...center(), fontFamily:FontForge.DEFAULT_FAMILY, fontSize:24, fill:'#94a3b8', textAlign:'center' }))); }
 
 function makeStar(cx, cy, r, fill){
   const pts = []; const spikes = 5, inner = r*0.45;

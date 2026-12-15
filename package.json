@@ -1,6 +1,6 @@
 {
   "name": "@openlibsdev/logo-maker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Logo editor engine on Fabric.js: text, curved text, shapes, 200 000+ icons, templates, gradients and patterns, layers, undo, export to SVG, PNG, PDF and ZIP with all sizes.",
   "type": "module",
   "main": "./src/logo-maker.js",

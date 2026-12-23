@@ -33,6 +33,12 @@ import JSZip from 'jszip';
 import { addCollection } from 'iconify-icon';   // registers the <iconify-icon> web component; sets are added locally
 // esm.sh exposes Fabric in different shapes — pick the working export form
 const fabric = fabricNS.fabric || (fabricNS.default && fabricNS.default.fabric) || fabricNS.default || fabricNS;
+// fabric 5 gives the canvas the text baseline 'alphabetical', a name canvases refuse (a console warning at every
+// drawing of a text, the baseline staying 'alphabetic'): the same styles, with the valid name
+if (fabric.Text && fabric.Text.prototype._setTextStyles) fabric.Text.prototype._setTextStyles = function (ctx, charStyle, forMeasuring) {
+  ctx.textBaseline = this.path ? ({ center: 'middle', ascender: 'top', descender: 'bottom' }[this.pathAlign] || 'alphabetic') : 'alphabetic';
+  ctx.font = this._getFontDeclaration(charStyle, forMeasuring);
+};
 
 /* ============ EVENT BUS ============ */
 const _bus = Object.create(null);
@@ -76,9 +82,7 @@ function log(msg, type){
 
 /* ============ CANVAS STATE ============ */
 let canvas, container;
-let W = 500, H = 500, displayW = 500, displayH = 500, baseZoom = 1, _lastClientW = 0;
-let designBg = '';
-let currentPattern = null;
+let W = 500, H = 500, baseZoom = 1, _lastClientW = 0;
 let _bgExportCanvas = null;          // background composite WITHOUT checker (true alpha) — for export
 let artboardRect = null;
 let appReady = false;
@@ -143,11 +147,11 @@ function setCanvasSize(w, h){
   if(ow && oh && (w !== ow || h !== oh) && objs.length){
     const rx = w / ow, ry = h / oh;
     objs.forEach(o => { o.set({ left:o.left*rx, top:o.top*ry, scaleX:(o.scaleX||1)*rx, scaleY:(o.scaleY||1)*ry }); o.setCoords(); });
-    setTimeout(snapshot, 0);
   }
   W = w; H = h;
   recomposeBackground();
   sizeCanvas();
+  if(w !== ow || h !== oh){ setTimeout(snapshot, 0); emit('size', { w:W, h:H }); }
 }
 function sizeCanvas(){
   const vw = Math.max(200, (window.visualViewport && window.visualViewport.width)  || document.documentElement.clientWidth  || window.innerWidth);
@@ -158,7 +162,6 @@ function sizeCanvas(){
   const winW = Math.max(60, Math.round(Math.min(aw, vw)));
   const winH = Math.max(60, Math.round(Math.min(ah, vh)));
   _lastClientW = winW;
-  displayW = winW; displayH = winH;
   canvas.setDimensions({ width: winW, height: winH });
   canvas.backgroundColor = pasteboardColor();
   if(artboardRect){ artboardRect.set({ width: W, height: H }); artboardRect.setCoords(); keepArtboardBack(); }
@@ -654,13 +657,7 @@ function drawCheckerOnCtx(x, w, h){
   x.fillStyle=b;
   for(let yy=0; yy<h; yy+=t) for(let xx=0; xx<w; xx+=t){ if(((xx/t|0)+(yy/t|0))%2===0) x.fillRect(xx,yy,t,t); }
 }
-function drawGradientOnCtx(x, w, h, def){
-  const stops=gradStops(def);
-  if(def.type==='linear'){ const c=angleCoords(def.angle,w,h); const g=x.createLinearGradient(c.x1,c.y1,c.x2,c.y2); stops.forEach(s=>g.addColorStop(s.offset,s.color)); x.fillStyle=g; x.fillRect(0,0,w,h); }
-  else if(def.type==='radial'){ const g=x.createRadialGradient(w/2,h/2,0,w/2,h/2,Math.max(w,h)/2); stops.forEach(s=>g.addColorStop(s.offset,s.color)); x.fillStyle=g; x.fillRect(0,0,w,h); }
-  else if(def.type==='conic' && x.createConicGradient){ const g=x.createConicGradient((def.angle||0)*Math.PI/180,w/2,h/2); const cols=stops.map(s=>s.color),n=cols.length; cols.forEach((c,i)=>g.addColorStop(i/n,c)); g.addColorStop(1,cols[0]); x.fillStyle=g; x.fillRect(0,0,w,h); }
-  else { x.fillStyle=stops[0].color; x.fillRect(0,0,w,h); const pts=[[0,0],[w,0],[0,h],[w,h],[w/2,h/2]]; stops.forEach((s,i)=>{ const p=pts[i%pts.length],r=Math.max(w,h)*0.75; const g=x.createRadialGradient(p[0],p[1],0,p[0],p[1],r); g.addColorStop(0,s.color); g.addColorStop(1,'rgba(0,0,0,0)'); x.fillStyle=g; x.fillRect(0,0,w,h); }); }
-}
+
 /* The artboard background is an ImageForge.Background description (usually { type:"layers", layers:[…] }, the first on top).
    The older layer list of this module ([{ type:"color"|"gradient"|"pattern", on, opacity 0-100, … }], first on top) is
    still read. */
@@ -920,7 +917,43 @@ async function exportPNG(size, transparent){
   const bytes = await ImageForge.encode(rawUrl, 'PNG');
   return new Blob([bytes], { type: ImageForge.mimeFor('PNG') });
 }
-function exportSVG(size){ return withArtboard(() => { const k = size / Math.max(W, H); return canvas.toSVG({ width: Math.round(W*k), height: Math.round(H*k), viewBox:{x:0,y:0,width:W,height:H} }); }); }
+/* Print: the logo (twice its size, on its background over white paper) in a hidden frame and the browser's print
+   dialog, where "Save as PDF" is too. opts.title: the printed document's title (the name a PDF gets). */
+async function printLogo(opts){
+  opts = opts || {};
+  const blob = await exportPNG(Math.max(W, H) * 2, false);
+  const url = URL.createObjectURL(blob);
+  const ifr = document.createElement('iframe');
+  ifr.setAttribute('aria-hidden', 'true'); ifr.tabIndex = -1;
+  ifr.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+  document.body.appendChild(ifr);
+  const d = ifr.contentWindow.document;
+  d.open();
+  d.write('<!doctype html><html><head><meta charset="utf-8"><title></title><style>@page{margin:10mm}html,body{margin:0}img{max-width:100%;height:auto;display:block;margin:0 auto}</style></head><body><img alt=""></body></html>');
+  d.close();
+  d.title = opts.title || 'logo';
+  return new Promise(resolve => {
+    let done = false;
+    const go = () => { if(done) return; done = true; try { ifr.contentWindow.focus(); ifr.contentWindow.print(); } catch(e){} setTimeout(() => { ifr.remove(); URL.revokeObjectURL(url); }, 1500); log(tr('j_print')); resolve(); };
+    const img = d.images[0]; img.onload = go; img.onerror = go; img.src = url;
+  });
+}
+/* ============ SVG: a real vector file ============
+   The artboard's background is written as SVG itself (a color, a gradient, a pattern; a picture stays a picture), not as
+   the on-screen bitmap with its checkerboard, so "transparent" stays transparent. The text is written as outlines of the
+   real font's glyphs, set by HarfBuzz as the browser sets them (font-forge's fabricSVG), so the logo looks the same on
+   every computer, with or without the fonts installed: the way logos are handed over. */
+async function exportSVG(size){
+  await BackForge.ready(_lastBg).catch(() => {});
+  const k = size / Math.max(W, H);
+  const svg = await FontForge.fabricSVG(canvas, () => withArtboard(() => {
+    const ex = artboardRect ? artboardRect.excludeFromExport : false;
+    if(artboardRect) artboardRect.excludeFromExport = true;   // the artboard's on-screen fill is replaced by the vector background below
+    try { return canvas.toSVG({ width: Math.round(W*k), height: Math.round(H*k), viewBox:{x:0,y:0,width:W,height:H} }); }
+    finally { if(artboardRect) artboardRect.excludeFromExport = ex; }
+  }), { skip: o => o.isArtboard, onError: e => log(tr('j_svg_text') + ' ' + (e && e.message || e), 'err') });
+  return BackForge.underSVG(svg, _lastBg);
+}
 // Render the artboard to an offscreen raster canvas at the requested size.
 async function rasterOf(size, transparent){
   const blob = await exportPNG(size, transparent);
@@ -938,7 +971,9 @@ async function rasterOf(size, transparent){
 // instead of every page wiring up its own (native canvas.toBlob included).
 async function exportBlob(size, transparent, mime, quality){
   const cv = await rasterOf(size, transparent);
-  const fmt = (mime || 'image/png').split('/')[1].toUpperCase();
+  // the format from the type: image/x-icon is ICO, image/svg+xml is SVG (not "X-ICON" / "SVG+XML")
+  const sub = String(mime || 'image/png').split('/').pop().split(';')[0].trim().toLowerCase();
+  const fmt = sub === 'x-icon' || sub === 'vnd.microsoft.icon' ? 'ICO' : sub === 'svg+xml' ? 'SVG' : sub.toUpperCase();
   const q = Math.round((quality == null ? 0.9 : quality) * 100);
   const bytes = await ImageForge.encode(cv.toDataURL('image/png'), fmt, { quality: q });
   // ImageForge.mimeFor(), not the caller's own "image/"+fmt guess: a few
@@ -960,12 +995,26 @@ async function exportZipBlob(){
     const blob = await exportPNG(s, true);
     zip.file(`logo-${s}.png`, blob);
   }
-  zip.file('logo.svg', exportSVG(Math.max(W,H)));
+  zip.file('logo.svg', await exportSVG(Math.max(W,H)));
   return zip.generateAsync({ type:'blob' });
 }
-function projectJSON(){ return JSON.stringify(canvas.toJSON(['isArtboard','isCurved','curved','__lmid','layerName'])); }
-function loadProject(obj){
-  canvas.loadFromJSON(obj, () => { reacquireArtboard(); canvas.getObjects().forEach(o=>{ tagId(o); o.setCoords(); }); sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); log(tr('j_project_loaded')); });
+// the project: fabric's JSON of the objects, and lmBackground — the background's settings (its layers), so a project,
+// the autosave and every undo step keep the background as it can still be edited (the artboard alone holds only its picture)
+function projectJSON(){ const o = canvas.toJSON(['isArtboard','isCurved','curved','__lmid','layerName']); o.lmBackground = _lastBg; return JSON.stringify(o); }
+function savedBackground(json){ try { const o = typeof json === 'string' ? JSON.parse(json) : json; return o && o.lmBackground; } catch(e){ return null; } }
+// after a project or an undo step is loaded: its background again (an older project without one keeps the current)
+function restoreBackground(json){ const bg = savedBackground(json); if(bg){ recomposeBackground(bg); emit('background', JSON.parse(JSON.stringify(_lastBg))); } }
+// the canvas size of a project or an undo step is its artboard's
+function adoptArtboardSize(){
+  if(!artboardRect) return;
+  const w = Math.round((artboardRect.width||0) * (artboardRect.scaleX||1)), h = Math.round((artboardRect.height||0) * (artboardRect.scaleY||1));
+  if(w >= 10 && h >= 10 && (w !== W || h !== H)){ W = w; H = h; emit('size', { w:W, h:H }); }
+}
+// opts.silent: no journal line (the page writes its own)
+function loadProject(obj, opts){
+  return new Promise(resolve => {
+    canvas.loadFromJSON(obj, () => { reacquireArtboard(); adoptArtboardSize(); restoreBackground(obj); canvas.getObjects().forEach(o=>{ tagId(o); o.setCoords(); }); sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); if(!(opts && opts.silent)) log(tr('j_project_loaded')); snapshot(); resolve(); });
+  });
 }
 function clearCanvas(){
   canvas.getObjects().filter(o=>!o.isArtboard).forEach(o=>canvas.remove(o));
@@ -1021,8 +1070,10 @@ function snapshot(){
   if(restoring || guideOp) return;
   clearTimeout(snapTimer);
   snapTimer = setTimeout(() => {
+    const json = projectJSON();
+    if(history[hidx] === json) return;
     history = history.slice(0, hidx+1);
-    history.push(projectJSON());
+    history.push(json);
     if(history.length > 60){ history.shift(); }
     hidx = history.length - 1;
     emit('history', { canUndo: hidx>0, canRedo: hidx<history.length-1 });
@@ -1041,8 +1092,10 @@ function reacquireArtboard(){
 }
 function restoreState(json){
   restoring = true;
-  canvas.loadFromJSON(json, () => { reacquireArtboard(); canvas.getObjects().forEach(o=>{ tagId(o); o.setCoords(); }); canvas.requestRenderAll(); announceLayers(); announceSelection(); restoring=false; emit('history', { canUndo: hidx>0, canRedo: hidx<history.length-1 }); fitArtboard(); });
+  canvas.loadFromJSON(json, () => { reacquireArtboard(); const ow=W, oh=H; adoptArtboardSize(); restoreBackground(json); canvas.getObjects().forEach(o=>{ tagId(o); o.setCoords(); }); if(W!==ow || H!==oh) sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); restoring=false; emit('history', { canUndo: hidx>0, canRedo: hidx<history.length-1 }); fitArtboard(); });
 }
+// the current state becomes the start of the history (nothing to undo yet): for a page once its first content is in
+function resetHistory(){ clearTimeout(snapTimer); history = [projectJSON()]; hidx = 0; emit('history', { canUndo:false, canRedo:false }); }
 function undo(){ if(hidx>0){ hidx--; restoreState(history[hidx]); } }
 function redo(){ if(hidx<history.length-1){ hidx++; restoreState(history[hidx]); } }
 
@@ -1218,7 +1271,7 @@ function init(opts){
 }
 
 /* ============ PUBLIC API ============ */
-const APP = { name: "Logo-Maker", version: "1.0.1" };
+const APP = { name: "Logo-Maker", version: "1.1.0" };
 const api = {
   APP, init, on, off, setUrls, setDark, fitToScreen,
   // i18n
@@ -1245,7 +1298,7 @@ const api = {
   // paint presets (page builds the pickers)
   textFontData:FontForge.textFontData, listNamedColors:ImageForge.listNamedColors, namedColorTexts:ImageForge.namedColorTexts, findNamedColor:ImageForge.findNamedColor, namedGrads:()=>NAMED_GRADS.slice(), gradTypes:()=>GRAD_TYPES.slice(),
   // background
-  patterns:()=>PATTERN_DEFS.map(p=>({id:p.id})), setBackground:recomposeBackground,
+  patterns:()=>PATTERN_DEFS.map(p=>({id:p.id})), setBackground:(config)=>{ recomposeBackground(config); snapshot(); }, getBackground:()=>JSON.parse(JSON.stringify(_lastBg)),
   // canvas size / zoom / view
   setCanvasSize, getSize, zoomIn, zoomOut, fit:fitFull, getView, isEditing,
   // layers
@@ -1254,8 +1307,8 @@ const api = {
   previewKinds:()=>PREVIEW_KINDS.map(p=>({kind:p[0], key:p[1]})),
   listExportFormats: ImageForge.listExportFormats,
   mimeFor: ImageForge.mimeFor,
-  exportPNG, exportSVG, exportBlob, exportPDFBlob, exportZipBlob, projectJSON, loadProject, clearCanvas, composeVariant,
+  exportPNG, exportSVG, exportBlob, exportPDFBlob, exportZipBlob, printLogo, projectJSON, loadProject, clearCanvas, composeVariant,
   // undo
-  undo, redo,
+  undo, redo, resetHistory,
 };
 export default api;

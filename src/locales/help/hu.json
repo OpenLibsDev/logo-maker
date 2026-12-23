@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "A képernyő áttekintése",
+   "A vászon jobb oldalon van (telefonon felül), az eszközpanel bal oldalon (telefonon alul) öt lappal: Vászon, Hozzáadás, Stílus/szín, Háttér és Rétegek. Kattintson egy objektumra a kijelöléséhez; a nagyítósáv a vászon alján van. A Visszavonás, Újra, Exportálás, Importálás, Napló és Útmutató gomb a felső eszköztáron van."
+  ],
+  [
+   "Elemek hozzáadása („Hozzáadás” lap)",
+   "Szöveg: címsor, egyszerű vagy körív mentén futó szöveg; a vásznon lévő szövegre duplán kattintva szerkesztheti. Alakzatok, ikonkönyvtár (Bootstrap Icons, Font Awesome, Tabler és Phosphor: válasszon készletet, és írjon be egy angol szót), stílusos ikonok, kész logók és saját kép."
+  ],
+  [
+   "Objektum beállítása („Stílus/szín” lap)",
+   "Jelöljön ki egy objektumot, és a lap mutatja a beállításait. Szöveg: maga a szöveg, a betűtípus (vagy saját betűtípusfájl), méret, félkövér, dőlt, aláhúzott, igazítás, betűköz és sormagasság. Minden színmezőnek van színgombja és egy mezője ImageMagick-színnévhez; a kitöltés és a körvonal színátmenet is lehet. Továbbá: árnyék, átlátszóság, forgatás, tükrözés, sorrend, másolás, törlés, csoportosítás, igazítás a vásznon, tükörmásolat, stílus másolása és beillesztése, valamint háttér ikonokhoz és alakzatokhoz."
+  ],
+  [
+   "Háttér — rétegek („Háttér” fül)",
+   "<p>A háttér <b>rétegek</b> listája, a legfelső elöl — ugyanaz a „Háttér” blokk, mint az oldal többi alkalmazásában. A jelölőnégyzet megjeleníti vagy elrejti a réteget, a nyilak a sorrendet változtatják, a kereszt eltávolítja, a „Réteg hozzáadása” új réteget tesz felülre. Kattintson egy rétegre, hogy lent szerkessze.</p><ul class=\"mb-0\"><li><b>Szín</b> — egyszínű kitöltés.</li><li><b>Színátmenet</b> — lineáris, sugaras, kúpos vagy hálós, bármennyi színnel.</li><li><b>Minta</b> — pöttyök, rácsok, vonalak, méhsejt, hullámok, körök, tégla, háromszögek és mások, saját színnel, mérettel, vastagsággal és háttérszínnel vagy anélkül.</li><li><b>Kép</b> — bármilyen formátumú fájl vagy előállított kép (színátmenet, plazma, szöveg…).</li></ul><p class=\"mb-0\">Minden rétegnek saját átlátszatlansága van. A sakktábla a vásznon átlátszóságot jelent.</p>"
+  ],
+  [
+   "Rétegek („Rétegek” fül)",
+   "<p class=\"mb-0\">A logó összes elemének listája. Kattintás — kijelölés; a nyilak átrendeznek; a lakat véd a véletlen módosításoktól; a kuka töröl. Dupla kattintás a néven — réteg átnevezése.</p>"
+  ],
+  [
+   "Vászon nagyítása",
+   "<p class=\"mb-0\">A nagyítási sáv a vászon alján van. <b>100%</b> = az egész vászon látszik (az ablakhoz igazítva). A „+” nagyít, a „−” kicsinyít (100% alatt is megengedett a távolabbi nézethez), az „igazítás” (vagy a „100%”-ra kattintás) pedig visszaállítja a teljes nézetet. Nagyításkor húzd a vásznat egy üres helyen ujjal/egérrel.</p>"
+  ],
+  [
+   "Projekt mentése és megnyitása",
+   "A „Projekt mentése (.json)” a „Exportálás” ablakban letölt egy fájlt a logó összes rétegével; őrizze meg, hogy később folytathassa. Az „Projekt megnyitása (.json)” az „Importálás” ablakban visszatölti. A munka a böngészőben is automatikusan mentődik: az „Importálás” ablak „Nem mentett munka visszaállítása” gombja visszahozza. Kész képhez exportáljon PNG, SVG vagy más formátumot."
+  ],
+  [
+   "A kész logó letöltése",
+   "A „Exportálás” ablakban adjon meg fájlnevet, válasszon formátumot — PNG (átlátszó), PNG (háttérrel), SVG (vektor), PDF vagy más képformátum — és szélességet, magasságot, majd nyomja meg a „Letöltés” gombot. A „Nyomtatás” kinyomtatja a logót, a „Csomag (ZIP)” több formátumot és méretet tartalmazó archívumot tölt le, a „Előnézet és letöltés” különböző hátterek előtt mutatja a logót (átlátszó, fehér, sötét, avatar), és letölti a kiválasztott változatot."
+  ],
+  [
+   "Gyorsbillentyűk",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — a kijelölt objektum törlése.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — objektum másolása.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — visszavonás / újra.</li><li><b>Dupla kattintás</b> a szövegen — szerkesztés közvetlenül a vásznon.</li><li>Húzd az objektum sarkait a méretezéshez; a felső fogantyút a forgatáshoz.</li></ul>"
+  ]
+ ]
+}

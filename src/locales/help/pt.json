@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Visão geral do ecrã",
+   "A área de trabalho está à direita (em cima num telemóvel) e o painel de ferramentas à esquerda (em baixo num telemóvel), com cinco separadores: Área de trabalho, Adicionar, Estilo/cor, Fundo e Camadas. Clique num objeto para o selecionar; a barra de zoom está no fundo da área de trabalho. Anular, Refazer, Exportar, Importar, Diário e Instruções estão na barra de ferramentas em cima."
+  ],
+  [
+   "Adicionar elementos (separador «Adicionar»)",
+   "Texto: título, texto simples ou texto circular; faça duplo clique num texto da área de trabalho para o editar. Formas, a biblioteca de ícones (Bootstrap Icons, Font Awesome, Tabler e Phosphor: escolha um conjunto e escreva uma palavra em inglês), ícones estilizados, logótipos prontos e a sua própria imagem."
+  ],
+  [
+   "Ajustar um objeto (separador «Estilo/cor»)",
+   "Selecione um objeto e o separador mostra as suas definições. Texto: o texto, o tipo de letra (ou o seu próprio ficheiro de tipo de letra), o tamanho, negrito, itálico, sublinhado, o alinhamento, o espaçamento entre letras e a altura da linha. Cada campo de cor tem um botão de cor e um campo para um nome de cor do ImageMagick; o preenchimento e o contorno também podem ser gradientes. Também: sombra, opacidade, rotação, espelhar, ordem, copiar, eliminar, agrupar, alinhar na área de trabalho, cópia espelhada, copiar/colar estilo e um fundo para ícones e formas."
+  ],
+  [
+   "Fundo — camadas (separador «Fundo»)",
+   "<p>O fundo é uma lista de <b>camadas</b>, a de cima primeiro — o mesmo bloco «Fundo» das outras aplicações do site. A caixa mostra ou oculta uma camada, as setas mudam a ordem, a cruz remove-a, «Adicionar uma camada» põe uma camada nova por cima. Clique numa camada para a editar em baixo.</p><ul class=\"mb-0\"><li><b>Cor</b> — um preenchimento sólido.</li><li><b>Gradiente</b> — linear, radial, cónico ou de malha, com quantas cores quiser.</li><li><b>Padrão</b> — pontos, grelhas, linhas, favo, ondas, círculos, tijolo, triângulos e mais, com cor, tamanho, espessura próprios e uma cor de fundo ou nenhuma.</li><li><b>Imagem</b> — um ficheiro de qualquer formato ou uma imagem gerada (gradiente, plasma, texto…).</li></ul><p class=\"mb-0\">Cada camada tem a sua opacidade. O xadrez na tela significa transparente.</p>"
+  ],
+  [
+   "Camadas (separador «Camadas»)",
+   "<p class=\"mb-0\">Uma lista de todos os elementos do logótipo. Clique para selecionar; as setas reordenam; o cadeado protege de edições acidentais; o caixote elimina. Duplo clique num nome para renomear a camada.</p>"
+  ],
+  [
+   "Zoom da tela",
+   "<p class=\"mb-0\">A barra de zoom está no fundo da tela. <b>100%</b> = toda a tela está visível (ajustada à janela). «+» aproxima, «−» afasta (abaixo de 100% é permitido para afastar mais), e «ajustar» (ou um clique em «100%») repõe a vista completa. Com zoom, arraste a tela por um ponto vazio com o dedo/rato.</p>"
+  ],
+  [
+   "Guardar e abrir um projeto",
+   "«Guardar projeto (.json)» na janela «Exportar» descarrega um ficheiro com todas as camadas do logótipo; guarde-o para continuar mais tarde. «Abrir projeto (.json)» na janela «Importar» volta a carregá-lo. O trabalho também é guardado automaticamente no navegador: «Restaurar trabalho não guardado» na janela «Importar» recupera-o. Para uma imagem final, exporte PNG, SVG ou outro formato."
+  ],
+  [
+   "Transferir o logótipo final",
+   "Na janela «Exportar» escreva um nome de ficheiro, escolha um formato — PNG (transparente), PNG (com fundo), SVG (vetor), PDF ou outro formato de imagem — e a largura e a altura, e prima «Transferir». «Imprimir» imprime o logótipo, «Conjunto (ZIP)» descarrega um ficheiro com vários formatos e tamanhos, «Pré-visualizar e transferir» mostra o logótipo sobre fundos diferentes (transparente, branco, escuro, avatar) e descarrega a variante escolhida."
+  ],
+  [
+   "Atalhos de teclado",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — eliminar o objeto selecionado.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — duplicar o objeto.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — anular / refazer.</li><li><b>Duplo clique</b> no texto — editá-lo diretamente na tela.</li><li>Arraste os cantos de um objeto para redimensionar; a pega de cima para rodar.</li></ul>"
+  ]
+ ]
+}

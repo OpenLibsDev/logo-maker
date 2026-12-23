@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Yfirlit yfir skjáinn",
+   "Strigi er hægra megin (efst í síma) og verkfæraspjaldið vinstra megin (neðst í síma) með fimm flipum: Strigi, Bæta við, Stíll/litur, Bakgrunnur og Lög. Smelltu á hlut til að velja hann; aðdráttarstikan er neðst á striganum. Afturkalla, Endurgera, Flytja út, Flytja inn, Dagbók og Leiðbeiningar eru á tækjastikunni efst."
+  ],
+  [
+   "Bæta við atriðum (flipinn „Bæta við“)",
+   "Texti: fyrirsögn, venjulegur texti eða hringtexti; tvísmelltu á texta á striganum til að breyta honum. Form, táknasafnið (Bootstrap Icons, Font Awesome, Tabler og Phosphor: veldu safn og sláðu inn enskt orð), stíluð tákn, tilbúin lógó og þín eigin mynd."
+  ],
+  [
+   "Stilla hlut (flipinn „Stíll/litur“)",
+   "Veldu hlut og flipinn sýnir stillingar hans. Texti: textinn sjálfur, letur (eða þín eigin leturskrá), stærð, feitletrað, skáletrað, undirstrikað, jöfnun, stafabil og línuhæð. Hvert litareitur er með litahnapp og reit fyrir litaheiti ImageMagick; fylling og útlína geta líka verið litbrigði. Einnig: skuggi, ógegnsæi, snúningur, speglun, röð, afrita, eyða, flokka, jafna á striganum, speglað afrit, afrita og líma stíl og bakgrunnur fyrir tákn og form."
+  ],
+  [
+   "Bakgrunnur — lög (flipinn «Bakgrunnur»)",
+   "<p>Bakgrunnurinn er listi <b>laga</b>, efsta lagið fyrst — sami „Bakgrunnur“-hluti og í öðrum forritum vefsins. Gátreiturinn sýnir eða felur lag, örvarnar breyta röðinni, krossinn fjarlægir það, «Bæta við lagi» setur nýtt lag efst. Smelltu á lag til að breyta því fyrir neðan.</p><ul class=\"mb-0\"><li><b>Litur</b> — heil fylling.</li><li><b>Litbrigði</b> — línuleg, geislalæg, keilulaga eða netlaga, með hvaða fjölda lita sem er.</li><li><b>Mynstur</b> — punktar, net, línur, býkúpa, bylgjur, hringir, múrsteinn, þríhyrningar og fleira, með eigin lit, stærð, þykkt og bakgrunnslit eða engan.</li><li><b>Mynd</b> — skrá á hvaða sniði sem er eða búin til (litbrigði, plasma, texti…).</li></ul><p class=\"mb-0\">Hvert lag hefur sitt eigið ógegnsæi. Skákborðið á striganum þýðir gegnsætt.</p>"
+  ],
+  [
+   "Lög (flipinn «Lög»)",
+   "<p class=\"mb-0\">Listi yfir alla þætti lógósins. Smellur — velja; örvar — endurraða; lás — vernda gegn óvart breytingum; ruslafata — eyða. Tvísmelltu á nafn til að endurnefna lagið.</p>"
+  ],
+  [
+   "Aðdráttur striga",
+   "<p class=\"mb-0\">Aðdráttarstikan er neðst á striganum. <b>100%</b> = allur striginn sést (lagaður að glugga). «+» stækkar, «−» minnkar (undir 100% er leyft til að fjarlægjast meira), og «laga» (eða smellur á «100%») skilar heildarsýn. Þegar aðdráttur er á, dragðu strigann á auðu svæði með fingri/mús.</p>"
+  ],
+  [
+   "Vista og opna verkefni",
+   "„Vista verkefni (.json)“ í glugganum „Flytja út“ sækir skrá með öllum lögum merkisins; geymdu hana til að halda áfram síðar. „Opna verkefni (.json)“ í glugganum „Flytja inn“ hleður henni aftur inn. Vinnan vistast líka sjálfkrafa í vafranum: „Endurheimta óvistaða vinnu“ í glugganum „Flytja inn“ sækir hana. Fyrir fullbúna mynd skaltu flytja út PNG, SVG eða annað snið."
+  ],
+  [
+   "Hlaða niður fullbúnu lógói",
+   "Í glugganum „Flytja út“ skaltu slá inn skráarheiti, velja snið — PNG (gegnsætt), PNG (með bakgrunni), SVG (vigur), PDF eða annað myndsnið — og breidd og hæð og ýta svo á „Hlaða niður“. „Prenta“ prentar merkið, „Safn (ZIP)“ sækir safnskrá með nokkrum sniðum og stærðum, „Forskoðun og niðurhal“ sýnir merkið á mismunandi bakgrunni (gegnsæjum, hvítum, dökkum, prófílmynd) og sækir valið afbrigði."
+  ],
+  [
+   "Flýtilyklar",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — eyða völdum hlut.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — afrita hlut.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — afturkalla / endurtaka.</li><li><b>Tvísmellur</b> á texta — breyta beint á striganum.</li><li>Dragðu horn hlutar til að breyta stærð; efra handfangið til að snúa.</li></ul>"
+  ]
+ ]
+}

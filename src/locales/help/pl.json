@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Przegląd ekranu",
+   "Obszar roboczy jest po prawej (na telefonie u góry), panel narzędzi po lewej (na telefonie u dołu) z pięcioma kartami: Obszar roboczy, Dodaj, Styl/kolor, Tło i Warstwy. Kliknij obiekt, aby go zaznaczyć; pasek powiększenia jest na dole obszaru roboczego. Cofnij, Ponów, Eksport, Import, Dziennik i Instrukcja są na pasku narzędzi u góry."
+  ],
+  [
+   "Dodawanie elementów (karta „Dodaj”)",
+   "Tekst: nagłówek, zwykły tekst lub tekst po okręgu; kliknij dwukrotnie tekst na obszarze roboczym, aby go edytować. Kształty, biblioteka ikon (Bootstrap Icons, Font Awesome, Tabler i Phosphor: wybierz zestaw i wpisz słowo po angielsku), stylizowane ikony, gotowe logo i własny obraz."
+  ],
+  [
+   "Ustawianie obiektu (karta „Styl/kolor”)",
+   "Zaznacz obiekt, a karta pokaże jego ustawienia. Tekst: treść, czcionka (lub własny plik czcionki), rozmiar, pogrubienie, kursywa, podkreślenie, wyrównanie, odstęp między literami i wysokość wiersza. Każde pole koloru ma przycisk koloru i pole na nazwę koloru ImageMagick; wypełnienie i obrys mogą też być gradientami. Ponadto: cień, krycie, obrót, odbicie, kolejność, kopiowanie, usuwanie, grupowanie, wyrównanie na obszarze roboczym, kopia lustrzana, kopiowanie i wklejanie stylu oraz podkład dla ikon i kształtów."
+  ],
+  [
+   "Tło — warstwy (zakładka „Tło”)",
+   "<p>Tło to lista <b>warstw</b>, górna jako pierwsza — ten sam blok „Tło” co w innych aplikacjach serwisu. Pole wyboru pokazuje lub ukrywa warstwę, strzałki zmieniają kolejność, krzyżyk ją usuwa, „Dodaj warstwę” kładzie nową warstwę na wierzch. Kliknij warstwę, aby edytować ją poniżej.</p><ul class=\"mb-0\"><li><b>Kolor</b> — jednolite wypełnienie.</li><li><b>Gradient</b> — liniowy, radialny, stożkowy lub siatkowy, z dowolną liczbą kolorów.</li><li><b>Wzór</b> — kropki, siatki, linie, plaster miodu, fale, okręgi, cegła, trójkąty i inne, z własnym kolorem, rozmiarem, grubością i kolorem tła lub bez.</li><li><b>Obraz</b> — plik w dowolnym formacie lub wygenerowany (gradient, plazma, tekst…).</li></ul><p class=\"mb-0\">Każda warstwa ma własne krycie. Szachownica na płótnie oznacza przezroczystość.</p>"
+  ],
+  [
+   "Warstwy (zakładka „Warstwy”)",
+   "<p class=\"mb-0\">Lista wszystkich elementów logo. Kliknięcie — zaznacz; strzałki — zmień kolejność; kłódka — zablokuj przed przypadkowymi zmianami; kosz — usuń. Dwuklik nazwy — zmień nazwę warstwy.</p>"
+  ],
+  [
+   "Powiększenie płótna",
+   "<p class=\"mb-0\">Pasek powiększenia jest na dole płótna. <b>100%</b> = całe płótno jest widoczne (dopasowane do okna). „+” powiększa, „−” pomniejsza (poniżej 100% jest dozwolone, by oddalić bardziej), a „dopasuj” (lub kliknięcie „100%”) przywraca pełny widok. Przy powiększeniu przeciągaj płótno za puste miejsce palcem/myszą.</p>"
+  ],
+  [
+   "Zapis i otwieranie projektu",
+   "„Zapisz projekt (.json)” w oknie „Eksport” pobiera plik ze wszystkimi warstwami logo; zachowaj go, aby kontynuować później. „Otwórz projekt (.json)” w oknie „Import” wczytuje go z powrotem. Praca jest też zapisywana w przeglądarce automatycznie: „Przywróć niezapisaną pracę” w oknie „Import” ją przywraca. Gotowy obraz wyeksportuj jako PNG, SVG lub inny format."
+  ],
+  [
+   "Pobierz gotowe logo",
+   "W oknie „Eksport” wpisz nazwę pliku, wybierz format — PNG (przezroczyste), PNG (z tłem), SVG (wektor), PDF lub inny format obrazu — oraz szerokość i wysokość, a potem naciśnij „Pobierz”. „Drukuj” drukuje logo, „Zestaw (ZIP)” pobiera archiwum z kilkoma formatami i rozmiarami, „Podgląd i pobieranie” pokazuje logo na różnych tłach (przezroczyste, białe, ciemne, awatar) i pobiera wybrany wariant."
+  ],
+  [
+   "Skróty klawiszowe",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — usuń zaznaczony obiekt.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — powiel obiekt.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — cofnij / ponów.</li><li><b>Dwuklik</b> na tekście — edytuj bezpośrednio na płótnie.</li><li>Ciągnij narożniki obiektu, aby skalować; górny uchwyt, aby obracać.</li></ul>"
+  ]
+ ]
+}

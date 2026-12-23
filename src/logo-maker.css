@@ -1,0 +1,89 @@
+/*!
+ * logo-maker.css — only what Bootstrap utilities and the frame (src/shared/layout.css) do not cover; the rest of the
+ * styling is Bootstrap classes in logo-maker_tpl.html, as in the other apps.
+ *
+ * License: MIT.
+ */
+
+/* the "Result" card is the canvas: it takes the screen height, the engine fits its canvas into #lmStage */
+[data-ol-app="logo-maker"] #olResult { display: flex; flex-direction: column; height: 62vh; min-height: 320px; overflow: hidden; }
+@media (min-width: 992px) { [data-ol-app="logo-maker"] #olResult { height: calc(100vh - 24px); } }
+[data-ol-app="logo-maker"] #olResult .ol-result-body { flex: 1 1 auto; min-height: 0; padding: 0; display: flex; flex-direction: column; }
+.canvas-area { min-width: 0; min-height: 0; }
+.canvas-scroll {
+  position: absolute; inset: 0; overflow: hidden; display: flex; align-items: center; justify-content: center;
+  background:
+    linear-gradient(45deg, rgba(128,128,128,.12) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(128,128,128,.12) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(128,128,128,.12) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(128,128,128,.12) 75%);
+  background-size: 22px 22px;
+  background-position: 0 0, 0 11px, 11px -11px, -11px 0;
+  touch-action: pan-y;
+}
+.canvas-shadow { position: relative; flex: 0 0 auto; }
+.lm-zoom { min-width: 56px; font-variant-numeric: tabular-nums; }
+/* The grid stays visible on any background (light, dark, a coloured gradient): every line is a dark + light pair
+   offset by 1px. */
+#gridOverlay { position: absolute; left: var(--lm-grid-left, 0); top: var(--lm-grid-top, 0); pointer-events: none; display: none;
+  background-image:
+    linear-gradient(to right,  rgba(0,0,0,.45) 1px, transparent 1px),
+    linear-gradient(to right,  rgba(255,255,255,.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,.45) 1px, transparent 1px);
+  background-size: 25px 25px;
+  background-position: 0 0, 1px 0, 0 0, 0 1px;
+  width: var(--lm-grid-w, auto); height: var(--lm-grid-h, auto); }
+#gridOverlay.on { display: block; }
+
+/* a label, its slider and the number */
+.lm-lbl { flex: 0 0 96px; }
+.lm-out { flex: 0 0 40px; font-variant-numeric: tabular-nums; }
+[data-ol-app="logo-maker"] input[type=range] { touch-action: pan-y; }   /* scrolling passes through; a sideways drag changes the value */
+
+/* shapes and icons: grids of equal buttons */
+.lm-shapes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.shape-btn { font-size: 1.25rem; }
+.icon-lib-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.icon-lib-grid .btn { width: 100%; }
+.icon-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; max-height: 340px; overflow-y: auto; }
+.lm-styled-grid { grid-template-columns: repeat(4, 1fr); max-height: none; }
+.icon-btn {
+  aspect-ratio: 1; display: flex; align-items: center; justify-content: center; padding: 0;
+  font-size: 1.35rem; color: var(--bs-body-color); border: 1px solid var(--bs-border-color); border-radius: 8px;
+  background: var(--bs-tertiary-bg); cursor: pointer; transition: .12s;
+}
+.icon-btn iconify-icon { font-size: 1.4rem; line-height: 1; }
+.icon-btn:hover, .icon-btn:focus-visible { background: var(--bs-primary); color: #fff; transform: translateY(-2px); }
+/* a styled icon: its colors and shape are CSS variables set per icon */
+.styled-badge { display: flex; align-items: center; justify-content: center; width: 74%; height: 74%; font-size: 1rem; background: var(--lm-badge-bg); border-radius: var(--lm-badge-radius); border: var(--lm-badge-border, none); color: var(--lm-badge-color); }
+
+/* ready-made logos */
+.tpl-card { cursor: pointer; transition: .15s; overflow: hidden; }
+.tpl-card:hover, .tpl-card:focus-visible { transform: translateY(-3px); border-color: var(--bs-primary) !important; }
+.tpl-thumb { height: 90px; display: flex; align-items: center; justify-content: center; background: #f8fafc; }
+.tpl-img { max-height: 80px; }
+
+/* layers: the selected object is marked */
+.layer { cursor: pointer; }
+.layer.active { border-color: var(--bs-primary) !important; background: var(--bs-primary-bg-subtle); }
+
+/* the gradient presets show their colors (where the browser draws a select's options) */
+.lm-grad-opt { color: #fff; }
+.lm-grad-opt[value="gr_ocean"]  { background: linear-gradient(90deg, #0ea5e9, #8b5cf6); }
+.lm-grad-opt[value="gr_sunset"] { background: linear-gradient(90deg, #f97316, #ec4899); }
+.lm-grad-opt[value="gr_forest"] { background: linear-gradient(90deg, #16a34a, #065f46); }
+.lm-grad-opt[value="gr_berry"]  { background: linear-gradient(90deg, #ec4899, #8b5cf6); }
+.lm-grad-opt[value="gr_sky"]    { background: linear-gradient(90deg, #38bdf8, #6366f1); }
+.lm-grad-opt[value="gr_flame"]  { background: linear-gradient(90deg, #f59e0b, #ef4444); }
+.lm-grad-opt[value="gr_mint"]   { background: linear-gradient(90deg, #2dd4bf, #22c55e); }
+.lm-grad-opt[value="gr_night"]  { background: linear-gradient(90deg, #1e293b, #6366f1); }
+
+/* the preview window: the logo on five backgrounds, the chosen one is marked */
+.pv-card { cursor: pointer; }
+.pv-card[aria-pressed="true"] { border-color: var(--bs-primary) !important; box-shadow: 0 0 0 .2rem rgba(var(--bs-primary-rgb), .25); }
+.pv-stage { height: 110px; background: #f1f5f9; }
+.pv-stage[data-k="dark"] { background: #0f172a; }
+.pv-stage[data-k="transparent"] { background: repeating-conic-gradient(#e2e8f0 0% 25%, #fff 0% 50%) 50% / 20px 20px; }
+.pv-img { max-width: 90%; max-height: 96px; }
+.lm-pv-img-round { border-radius: 50%; }

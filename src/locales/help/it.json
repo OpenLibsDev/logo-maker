@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Panoramica dello schermo",
+   "L’area di lavoro è a destra (in alto su un telefono), il pannello degli strumenti a sinistra (in basso su un telefono) con cinque schede: Area di lavoro, Aggiungi, Stile/colore, Sfondo e Livelli. Fai clic su un oggetto per selezionarlo; la barra dello zoom è in fondo all’area di lavoro. Annulla, Ripeti, Esporta, Importa, Registro e Istruzioni sono nella barra degli strumenti in alto."
+  ],
+  [
+   "Aggiungere elementi (scheda «Aggiungi»)",
+   "Testo: titolo, testo semplice o testo circolare; fai doppio clic su un testo nell’area di lavoro per modificarlo. Forme, la libreria di icone (Bootstrap Icons, Font Awesome, Tabler e Phosphor: scegli una raccolta e digita una parola in inglese), icone stilizzate, loghi pronti e la tua immagine."
+  ],
+  [
+   "Regolare un oggetto (scheda «Stile/colore»)",
+   "Seleziona un oggetto e la scheda mostra le sue impostazioni. Testo: il testo, il carattere (o un tuo file di carattere), la dimensione, grassetto, corsivo, sottolineato, l’allineamento, la spaziatura e l’interlinea. Ogni campo colore ha un pulsante colore e un campo per un nome di colore ImageMagick; riempimento e contorno possono anche essere sfumature. Inoltre: ombra, opacità, rotazione, ribaltamento, ordine, copia, eliminazione, gruppo, allineamento nell’area di lavoro, copia speculare, copia/incolla stile e uno sfondo per icone e forme."
+  ],
+  [
+   "Sfondo — livelli (scheda «Sfondo»)",
+   "<p>Lo sfondo è un elenco di <b>livelli</b>, quello in alto per primo: lo stesso blocco «Sfondo» delle altre app del sito. La casella mostra o nasconde un livello, le frecce cambiano l’ordine, la croce lo rimuove, «Aggiungi un livello» mette un nuovo livello in cima. Fai clic su un livello per modificarlo sotto.</p><ul class=\"mb-0\"><li><b>Colore</b> — un riempimento pieno.</li><li><b>Sfumatura</b> — lineare, radiale, conica o a maglia, con quanti colori vuoi.</li><li><b>Motivo</b> — punti, griglie, linee, nido d’ape, onde, cerchi, mattoni, triangoli e altri, con colore, dimensione, spessore propri e un colore di sfondo o nessuno.</li><li><b>Immagine</b> — un file di qualsiasi formato o un’immagine generata (sfumatura, plasma, testo…).</li></ul><p class=\"mb-0\">Ogni livello ha la propria opacità. La scacchiera sulla tela indica la trasparenza.</p>"
+  ],
+  [
+   "Livelli (scheda «Livelli»)",
+   "<p class=\"mb-0\">Un elenco di tutti gli elementi del logo. Clic per selezionare; le frecce riordinano; il lucchetto protegge dalle modifiche accidentali; il cestino elimina. Doppio clic su un nome per rinominare il livello.</p>"
+  ],
+  [
+   "Zoom della tela",
+   "<p class=\"mb-0\">La barra dello zoom è in basso nella tela. <b>100%</b> = tutta la tela è visibile (adattata alla finestra). «+» ingrandisce, «−» riduce (sotto il 100% è consentito per allontanarsi di più), e «adatta» (o un clic su «100%») ripristina la vista intera. Quando è ingrandita, trascina la tela da un punto vuoto con dito/mouse.</p>"
+  ],
+  [
+   "Salvare e aprire un progetto",
+   "«Salva progetto (.json)» nella finestra «Esporta» scarica un file con tutti i livelli del logo; conservatelo per continuare più tardi. «Apri progetto (.json)» nella finestra «Importa» lo ricarica. Il lavoro viene anche salvato automaticamente nel browser: «Ripristina il lavoro non salvato» nella finestra «Importa» lo recupera. Per un'immagine finita esportate PNG, SVG o un altro formato."
+  ],
+  [
+   "Scaricare il logo finito",
+   "Nella finestra «Esporta» inserite un nome di file, scegliete un formato — PNG (trasparente), PNG (con sfondo), SVG (vettoriale), PDF o un altro formato immagine — e larghezza e altezza, poi premete «Scarica». «Stampa» stampa il logo, «Pacchetto (ZIP)» scarica un archivio con più formati e dimensioni, «Anteprima e download» mostra il logo su sfondi diversi (trasparente, bianco, scuro, avatar) e scarica la variante scelta."
+  ],
+  [
+   "Scorciatoie da tastiera",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — elimina l’oggetto selezionato.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — duplica l’oggetto.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — annulla / ripeti.</li><li><b>Doppio clic</b> sul testo — modificalo direttamente sulla tela.</li><li>Trascina gli angoli di un oggetto per ridimensionarlo; la maniglia in alto per ruotarlo.</li></ul>"
+  ]
+ ]
+}

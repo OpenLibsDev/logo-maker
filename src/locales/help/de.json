@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Überblick über den Bildschirm",
+   "Die Arbeitsfläche ist rechts (auf dem Handy oben), das Werkzeugfeld links (auf dem Handy unten) mit fünf Reitern: Arbeitsfläche, Hinzufügen, Stil/Farbe, Hintergrund und Ebenen. Klicken Sie ein Objekt an, um es auszuwählen; die Zoomleiste ist unten an der Arbeitsfläche. Rückgängig, Wiederholen, Export, Import, Journal und Anleitung sind in der Werkzeugleiste oben."
+  ],
+  [
+   "Elemente hinzufügen (Reiter „Hinzufügen“)",
+   "Text: Überschrift, normaler oder kreisförmiger Text; ein Doppelklick auf Text auf der Arbeitsfläche öffnet die Bearbeitung. Formen, die Symbolbibliothek (Bootstrap Icons, Font Awesome, Tabler und Phosphor: Satz wählen und ein englisches Wort eingeben), gestaltete Symbole, fertige Logos und ein eigenes Bild."
+  ],
+  [
+   "Objekt anpassen (Reiter „Stil/Farbe“)",
+   "Wählen Sie ein Objekt aus, und der Reiter zeigt seine Einstellungen. Text: der Text, die Schrift (oder eine eigene Schriftdatei), Größe, fett, kursiv, unterstrichen, Ausrichtung, Zeichenabstand und Zeilenhöhe. Jedes Farbfeld hat eine Farbtaste und ein Feld für einen ImageMagick-Farbnamen; Füllung und Kontur können auch Verläufe sein. Außerdem: Schatten, Deckkraft, Drehung, Spiegeln, Reihenfolge, Kopieren, Löschen, Gruppieren, Ausrichten auf der Arbeitsfläche, Spiegelkopie, Stil kopieren/einfügen und ein Hintergrund für Symbole und Formen."
+  ],
+  [
+   "Hintergrund — Ebenen (Reiter „Hintergrund“)",
+   "<p>Der Hintergrund ist eine Liste von <b>Ebenen</b>, die oberste zuerst — derselbe Block „Hintergrund“ wie in den anderen Apps der Website. Das Kästchen zeigt oder verbirgt eine Ebene, die Pfeile ändern die Reihenfolge, das Kreuz entfernt sie, „Ebene hinzufügen“ legt eine neue Ebene obenauf. Klicken Sie auf eine Ebene, um sie unten zu bearbeiten.</p><ul class=\"mb-0\"><li><b>Farbe</b> — eine Vollfläche.</li><li><b>Verlauf</b> — linear, radial, konisch oder Mesh, mit beliebig vielen Farben.</li><li><b>Muster</b> — Punkte, Gitter, Linien, Waben, Wellen, Kreise, Ziegel, Dreiecke und mehr, mit eigener Farbe, Größe, Stärke und Hintergrundfarbe oder ohne.</li><li><b>Bild</b> — eine Datei beliebigen Formats oder ein erzeugtes (Verlauf, Plasma, Text…).</li></ul><p class=\"mb-0\">Jede Ebene hat ihre eigene Deckkraft. Das Schachbrett auf der Leinwand bedeutet transparent.</p>"
+  ],
+  [
+   "Ebenen (Reiter „Ebenen“)",
+   "<p class=\"mb-0\">Eine Liste aller Elemente des Logos. Klick zum Auswählen; die Pfeile ordnen um; das Schloss schützt vor versehentlichen Änderungen; der Papierkorb entfernt. Doppelklick auf einen Namen benennt die Ebene um.</p>"
+  ],
+  [
+   "Leinwand-Zoom",
+   "<p class=\"mb-0\">Die Zoom-Leiste ist unten an der Leinwand. <b>100%</b> = die ganze Leinwand ist sichtbar (ins Fenster eingepasst). „+“ vergrößert, „−“ verkleinert (unter 100% ist erlaubt, um weiter herauszuzoomen), und „anpassen“ (oder ein Klick auf „100%“) stellt die Gesamtansicht wieder her. Beim Hineinzoomen ziehst du die Leinwand an einer freien Stelle mit Finger/Maus.</p>"
+  ],
+  [
+   "Projekt speichern und öffnen",
+   "„Projekt speichern (.json)“ im Fenster „Export“ lädt eine Datei mit allen Ebenen Ihres Logos herunter; bewahren Sie sie auf, um später weiterzuarbeiten. „Projekt öffnen (.json)“ im Fenster „Import“ lädt sie wieder. Ihre Arbeit wird außerdem automatisch im Browser gespeichert: „Nicht gespeicherte Arbeit wiederherstellen“ im Fenster „Import“ holt sie zurück. Für ein fertiges Bild exportieren Sie PNG, SVG oder ein anderes Format."
+  ],
+  [
+   "Fertiges Logo herunterladen",
+   "Geben Sie im Fenster „Export“ einen Dateinamen ein, wählen Sie ein Format — PNG (transparent), PNG (mit Hintergrund), SVG (Vektor), PDF oder eines der anderen Bildformate — sowie Breite und Höhe und klicken Sie auf „Herunterladen“. „Drucken“ druckt das Logo, „Paket (ZIP)“ lädt ein Archiv mit mehreren Formaten und Größen herunter, „Vorschau und Download“ zeigt das Logo auf verschiedenen Hintergründen (transparent, weiß, dunkel, Avatar) und lädt die gewählte Variante herunter."
+  ],
+  [
+   "Tastenkürzel",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — ausgewähltes Objekt löschen.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — Objekt duplizieren.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — rückgängig / wiederholen.</li><li><b>Doppelklick</b> auf Text — direkt auf der Leinwand bearbeiten.</li><li>Ziehe an den Ecken eines Objekts zum Skalieren; am oberen Griff zum Drehen.</li></ul>"
+  ]
+ ]
+}

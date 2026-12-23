@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Vue d’ensemble de l’écran",
+   "La zone de travail est à droite (en haut sur un téléphone), le panneau d’outils à gauche (en bas sur un téléphone) avec cinq onglets : Zone de travail, Ajouter, Style/couleur, Arrière-plan et Calques. Cliquez sur un objet pour le sélectionner ; la barre de zoom est en bas de la zone de travail. Annuler, Rétablir, Exporter, Importer, Journal et Instructions sont dans la barre d’outils en haut."
+  ],
+  [
+   "Ajouter des éléments (onglet « Ajouter »)",
+   "Texte : titre, texte simple ou texte circulaire ; double-cliquez sur un texte de la zone de travail pour le modifier. Formes, bibliothèque d’icônes (Bootstrap Icons, Font Awesome, Tabler et Phosphor : choisissez une collection et tapez un mot en anglais), icônes stylisées, logos prêts à l’emploi et votre propre image."
+  ],
+  [
+   "Régler un objet (onglet « Style/couleur »)",
+   "Sélectionnez un objet et l’onglet affiche ses réglages. Texte : le texte, la police (ou votre propre fichier de police), la taille, gras, italique, souligné, l’alignement, l’espacement des lettres et la hauteur de ligne. Chaque champ de couleur a un bouton de couleur et un champ pour un nom de couleur ImageMagick ; le remplissage et le contour peuvent aussi être des dégradés. Aussi : ombre, opacité, rotation, miroir, ordre, copie, suppression, groupe, alignement sur la zone de travail, copie miroir, copier/coller le style et un fond pour les icônes et les formes."
+  ],
+  [
+   "Fond — calques (onglet « Fond »)",
+   "<p>Le fond est une liste de <b>calques</b>, celui du dessus en premier — le même bloc « Fond » que dans les autres applications du site. La case affiche ou masque un calque, les flèches changent l’ordre, la croix le supprime, « Ajouter un calque » pose un nouveau calque au-dessus. Cliquez sur un calque pour le modifier en dessous.</p><ul class=\"mb-0\"><li><b>Couleur</b> — un aplat.</li><li><b>Dégradé</b> — linéaire, radial, conique ou maillé, avec autant de couleurs que voulu.</li><li><b>Motif</b> — points, grilles, lignes, nid d’abeille, vagues, cercles, briques, triangles et d’autres, avec sa couleur, sa taille, son épaisseur et une couleur de fond ou aucune.</li><li><b>Image</b> — un fichier de tout format, ou une image générée (dégradé, plasma, texte…).</li></ul><p class=\"mb-0\">Chaque calque a sa propre opacité. Le damier sur la toile signifie transparent.</p>"
+  ],
+  [
+   "Calques (onglet « Calques »)",
+   "<p class=\"mb-0\">La liste de tous les éléments du logo. Cliquez pour sélectionner ; les flèches réordonnent ; le cadenas protège des modifications accidentelles ; la corbeille supprime. Double-cliquez un nom pour renommer le calque.</p>"
+  ],
+  [
+   "Zoom du canevas",
+   "<p class=\"mb-0\">La barre de zoom est en bas du canevas. <b>100%</b> = tout le canevas est visible (ajusté à la fenêtre). « + » zoome, « − » dézoome (en dessous de 100% est permis pour s’éloigner davantage), et « ajuster » (ou un clic sur « 100% ») rétablit la vue complète. En zoom avant, faites glisser le canevas par une zone vide au doigt/à la souris.</p>"
+  ],
+  [
+   "Enregistrer et ouvrir un projet",
+   "« Enregistrer le projet (.json) » dans la fenêtre « Exporter » télécharge un fichier avec tous les calques de votre logo ; gardez-le pour continuer plus tard. « Ouvrir le projet (.json) » dans la fenêtre « Importer » le recharge. Votre travail est aussi enregistré automatiquement dans le navigateur : « Restaurer le travail non enregistré » dans la fenêtre « Importer » le récupère. Pour une image finale, exportez en PNG, SVG ou un autre format."
+  ],
+  [
+   "Télécharger le logo final",
+   "Dans la fenêtre « Exporter », saisissez un nom de fichier, choisissez un format — PNG (transparent), PNG (avec fond), SVG (vecteur), PDF ou un autre format d'image — ainsi que la largeur et la hauteur, puis appuyez sur « Télécharger ». « Imprimer » imprime le logo, « Lot (ZIP) » télécharge une archive avec plusieurs formats et tailles, « Aperçu et téléchargement » montre le logo sur différents fonds (transparent, blanc, sombre, avatar) et télécharge la variante choisie."
+  ],
+  [
+   "Raccourcis clavier",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — supprimer l’objet sélectionné.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — dupliquer l’objet.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — annuler / rétablir.</li><li><b>Double-clic</b> sur le texte — le modifier directement sur le canevas.</li><li>Tirez les coins d’un objet pour le redimensionner ; la poignée du haut pour pivoter.</li></ul>"
+  ]
+ ]
+}

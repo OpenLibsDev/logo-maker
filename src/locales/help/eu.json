@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Pantailaren ikuspegi orokorra",
+   "Oihala eskuinean dago (telefonoan goian) eta tresna-panela ezkerrean (telefonoan behean), bost fitxarekin: Oihala, Gehitu, Estiloa/kolorea, Atzeko planoa eta Geruzak. Egin klik objektu batean hautatzeko; zoom-barra oihalaren behealdean dago. Desegin, Berregin, Esportatu, Inportatu, Egunkaria eta Jarraibideak goiko tresna-barran daude."
+  ],
+  [
+   "Elementuak gehitzea («Gehitu» fitxa)",
+   "Testua: izenburua, testu arrunta edo testu zirkularra; egin klik bikoitza oihaleko testu batean editatzeko. Formak, ikono-liburutegia (Bootstrap Icons, Font Awesome, Tabler eta Phosphor: aukeratu multzo bat eta idatzi hitz bat ingelesez), estilodun ikonoak, logo prestatuak eta zure irudia."
+  ],
+  [
+   "Objektu bat doitzea («Estiloa/kolorea» fitxa)",
+   "Hautatu objektu bat eta fitxak bere ezarpenak erakutsiko ditu. Testua: testua bera, letra-tipoa (edo zure letra-tipo fitxategia), tamaina, lodia, etzana, azpimarratua, lerrokadura, letren arteko tartea eta lerro-altuera. Kolore-eremu bakoitzak kolore-botoi bat eta ImageMagick kolore-izen baterako eremu bat ditu; betegarria eta trazua gradienteak ere izan daitezke. Gainera: itzala, opakutasuna, biraketa, ispilatzea, ordena, kopiatzea, ezabatzea, taldekatzea, oihalean lerrokatzea, ispilu-kopia, estiloa kopiatu eta itsastea eta ikono eta formentzako atzealdea."
+  ],
+  [
+   "Atzealdea — geruzak («Atzealdea» fitxa)",
+   "<p>Atzealdea <b>geruzen</b> zerrenda bat da, goikoa lehenengo — guneko beste aplikazioetako «Atzealdea» bloke bera. Kontrol-laukiak geruza erakutsi edo ezkutatzen du, geziek ordena aldatzen dute, gurutzeak kentzen du, «Gehitu geruza bat»(e)k geruza berri bat jartzen du goian. Egin klik geruza batean behean editatzeko.</p><ul class=\"mb-0\"><li><b>Kolorea</b> — betegarri solidoa.</li><li><b>Gradientea</b> — lineala, erradiala, konikoa edo sareduna, nahi beste kolorerekin.</li><li><b>Eredua</b> — puntuak, saretak, lerroak, abaraska, olatuak, zirkuluak, adreilua, triangeluak eta gehiago, bere kolore, neurri, lodiera eta atzeko kolore batekin edo gabe.</li><li><b>Irudia</b> — edozein formatuko fitxategia edo sortutako bat (gradientea, plasma, testua…).</li></ul><p class=\"mb-0\">Geruza bakoitzak bere opakutasuna du. Mihiseko xake-taulak gardena esan nahi du.</p>"
+  ],
+  [
+   "Geruzak («Geruzak» fitxa)",
+   "<p class=\"mb-0\">Logoaren elementu guztien zerrenda. Klik — hautatu; geziek berrantolatzen dute; sarrailak ustekabeko aldaketetatik babesten du; zakarrontziak ezabatzen du. Klik bikoitza izenean geruza berrizendatzeko.</p>"
+  ],
+  [
+   "Oihalaren zooma",
+   "<p class=\"mb-0\">Zoom-barra oihalaren behealdean dago. <b>100%</b> = oihal osoa ikusgai dago (leihora doituta). «+»k hurbiltzen du, «−»k urruntzen (%100etik behera onartuta dago gehiago urruntzeko), eta «doitu»k (edo «100%»n klik eginda) ikuspegi osoa itzultzen du. Hurbilduta, arrastatu oihala leku huts batetik hatzaz/saguaz.</p>"
+  ],
+  [
+   "Proiektua gorde eta irekitzea",
+   "«Esportatu» leihoko «Gorde proiektua (.json)» aukerak logotipoaren geruza guztiak dituen fitxategia deskargatzen du; gorde ezazu geroago jarraitzeko. «Inportatu» leihoko «Ireki proiektua (.json)» aukerak berriz kargatzen du. Lana nabigatzailean ere automatikoki gordetzen da: «Inportatu» leihoko «Leheneratu gorde gabeko lana» aukerak itzultzen du. Irudi amaitu baterako, esportatu PNG, SVG edo beste formatu batean."
+  ],
+  [
+   "Amaitutako logoa deskargatzea",
+   "«Esportatu» leihoan idatzi fitxategiaren izena, aukeratu formatua —PNG (gardena), PNG (atzealdearekin), SVG (bektorea), PDF edo beste irudi-formatu bat— eta zabalera eta altuera, eta sakatu «Deskargatu». «Inprimatu» aukerak logotipoa inprimatzen du, «Multzoa (ZIP)» aukerak hainbat formatu eta tamaina dituen artxiboa deskargatzen du, «Aurrebista eta deskarga» aukerak logotipoa hainbat atzealdetan erakusten du (gardena, zuria, iluna, avatarra) eta aukeratutakoa deskargatzen du."
+  ],
+  [
+   "Teklatuko lasterbideak",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — ezabatu hautatutako objektua.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — bikoiztu objektua.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — desegin / berregin.</li><li><b>Klik bikoitza</b> testuan — editatu zuzenean oihalean.</li><li>Arrastatu objektuaren izkinak tamaina aldatzeko; goiko heldulekua biratzeko.</li></ul>"
+  ]
+ ]
+}

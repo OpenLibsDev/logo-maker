@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Přehled obrazovky",
+   "Plátno je vpravo (na telefonu nahoře), panel nástrojů vlevo (na telefonu dole) s pěti kartami: Plátno, Přidat, Styl/barva, Pozadí a Vrstvy. Kliknutím objekt vyberete; lišta přiblížení je dole na plátně. Zpět, Znovu, Export, Import, Deník a Návod jsou na liště nahoře."
+  ],
+  [
+   "Přidání prvků (karta „Přidat“)",
+   "Text: nadpis, obyčejný nebo kruhový text; dvojklikem na text na plátně jej upravíte. Tvary, knihovna ikon (Bootstrap Icons, Font Awesome, Tabler a Phosphor: zvolte sadu a napište anglické slovo), stylizované ikony, hotová loga a vlastní obrázek."
+  ],
+  [
+   "Úprava objektu (karta „Styl/barva“)",
+   "Vyberte objekt a karta ukáže jeho nastavení. Text: samotný text, písmo (nebo vlastní soubor písma), velikost, tučné, kurzíva, podtržení, zarovnání, mezery mezi písmeny a výška řádku. Každé pole barvy má tlačítko barvy a pole pro název barvy ImageMagick; výplň a obrys mohou být i přechody. Dále: stín, průhlednost, otočení, převrácení, pořadí, kopie, smazání, seskupení, zarovnání na plátně, zrcadlová kopie, kopírování a vložení stylu a podklad pro ikony a tvary."
+  ],
+  [
+   "Pozadí — vrstvy (záložka „Pozadí“)",
+   "<p>Pozadí je seznam <b>vrstev</b>, horní první — stejný blok „Pozadí“ jako v ostatních aplikacích webu. Zaškrtávací pole vrstvu ukáže nebo skryje, šipky mění pořadí, křížek ji odebere, „Přidat vrstvu“ položí novou vrstvu navrch. Klepnutím na vrstvu ji upravíte níže.</p><ul class=\"mb-0\"><li><b>Barva</b> — plná výplň.</li><li><b>Přechod</b> — lineární, kruhový, kuželový nebo síťový, s libovolným počtem barev.</li><li><b>Vzor</b> — tečky, mřížky, čáry, plástev, vlny, kruhy, cihly, trojúhelníky a další, s vlastní barvou, velikostí, tloušťkou a barvou pozadí nebo bez.</li><li><b>Obrázek</b> — soubor libovolného formátu nebo vygenerovaný (přechod, plazma, text…).</li></ul><p class=\"mb-0\">Každá vrstva má vlastní krytí. Šachovnice na plátně znamená průhlednost.</p>"
+  ],
+  [
+   "Vrstvy (záložka „Vrstvy“)",
+   "<p class=\"mb-0\">Seznam všech prvků loga. Kliknutí — vybrat; šipky — změnit pořadí; zámek — chránit před nechtěnými úpravami; koš — smazat. Dvojklik na název — přejmenovat vrstvu.</p>"
+  ],
+  [
+   "Přiblížení plátna",
+   "<p class=\"mb-0\">Lišta přiblížení je dole na plátně. <b>100%</b> = celé plátno je vidět (přizpůsobeno oknu). „+“ přibližuje, „−“ oddaluje (pod 100% je povoleno pro větší oddálení) a „přizpůsobit“ (nebo kliknutí na „100%“) obnoví celkový pohled. Při přiblížení táhněte plátnem za prázdné místo prstem/myší.</p>"
+  ],
+  [
+   "Uložení a otevření projektu",
+   "„Uložit projekt (.json)“ v okně „Export“ stáhne soubor se všemi vrstvami loga; uschovejte si ho a pokračujte později. „Otevřít projekt (.json)“ v okně „Import“ ho znovu načte. Práce se také automaticky ukládá v prohlížeči: „Obnovit neuloženou práci“ v okně „Import“ ji vrátí. Hotový obrázek exportujte jako PNG, SVG nebo jiný formát."
+  ],
+  [
+   "Stažení hotového loga",
+   "V okně „Export“ zadejte název souboru, zvolte formát — PNG (průhledné), PNG (s pozadím), SVG (vektor), PDF nebo jiný obrazový formát — a šířku a výšku a stiskněte „Stáhnout“. „Tisk“ vytiskne logo, „Sada (ZIP)“ stáhne archiv s několika formáty a velikostmi, „Náhled a stažení“ ukáže logo na různých pozadích (průhledné, bílé, tmavé, avatar) a stáhne zvolenou variantu."
+  ],
+  [
+   "Klávesové zkratky",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — smazat vybraný objekt.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — duplikovat objekt.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — zpět / vpřed.</li><li><b>Dvojklik</b> na text — upravit přímo na plátně.</li><li>Táhněte za rohy objektu pro změnu velikosti; za horní úchyt pro otočení.</li></ul>"
+  ]
+ ]
+}

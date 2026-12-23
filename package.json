@@ -1,6 +1,6 @@
 {
   "name": "@openlibsdev/logo-maker",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Logo editor engine on Fabric.js: text, curved text, shapes, 200 000+ icons, templates, gradients and patterns, layers, undo, export to SVG, PNG, PDF and ZIP with all sizes.",
   "type": "module",
   "main": "./src/logo-maker.js",
@@ -10,11 +10,19 @@
     ".": {
       "types": "./index.d.ts",
       "import": "./src/logo-maker.js"
-    }
+    },
+    "./ui": {
+      "types": "./ui.d.ts",
+      "import": "./src/logo-maker_ui.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
   },
   "files": [
     "src",
+    "demo",
     "index.d.ts",
+    "ui.d.ts",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
@@ -26,12 +34,17 @@
     "openlibs",
     "esm",
     "browser",
+    "bootstrap",
+    "i18n",
     "logo",
     "maker"
   ],
   "license": "MIT",
-  "author": "OpenLibsDev",
-  "homepage": "https://openlibs.dev/en/app/logo-maker/",
+  "author": {
+    "name": "OpenLibs",
+    "url": "https://openlibs.dev"
+  },
+  "homepage": "https://openlibs.dev/en/lib/logo-maker/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/OpenLibsDev/logo-maker.git"
@@ -40,10 +53,22 @@
     "url": "https://github.com/OpenLibsDev/logo-maker/issues"
   },
   "dependencies": {
-    "@openlibsdev/font-forge": "^1.0.1",
-    "@openlibsdev/image-forge": "^1.0.0",
+    "@openlibsdev/font-forge": "^1.1.0",
+    "@openlibsdev/image-forge": "^1.1.0",
     "fabric": "^5.3.0",
     "iconify-icon": "^2.1.0",
     "jszip": "^3.10.1"
+  },
+  "peerDependencies": {
+    "@openlibsdev/app-kit": "^1.0.0",
+    "bootstrap": "^5.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@openlibsdev/app-kit": {
+      "optional": true
+    },
+    "bootstrap": {
+      "optional": true
+    }
   }
 }

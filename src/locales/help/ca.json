@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Visió general de la pantalla",
+   "El llenç és a la dreta (a dalt en un telèfon) i el tauler d’eines a l’esquerra (a baix en un telèfon), amb cinc pestanyes: Llenç, Afegeix, Estil/color, Fons i Capes. Feu clic en un objecte per seleccionar-lo; la barra de zoom és a la part inferior del llenç. Desfés, Refés, Exporta, Importa, Diari i Instruccions són a la barra d’eines de dalt."
+  ],
+  [
+   "Afegir elements (pestanya «Afegeix»)",
+   "Text: títol, text normal o text circular; feu doble clic en un text del llenç per editar-lo. Formes, la biblioteca d’icones (Bootstrap Icons, Font Awesome, Tabler i Phosphor: trieu un conjunt i escriviu una paraula en anglès), icones amb estil, logotips fets i la vostra imatge."
+  ],
+  [
+   "Ajustar un objecte (pestanya «Estil/color»)",
+   "Seleccioneu un objecte i la pestanya en mostra els paràmetres. Text: el text, el tipus de lletra (o el vostre fitxer de tipus de lletra), la mida, negreta, cursiva, subratllat, l’alineació, l’espaiat entre lletres i l’alçada de línia. Cada camp de color té un botó de color i un camp per a un nom de color d’ImageMagick; l’emplenament i el contorn també poden ser degradats. A més: ombra, opacitat, rotació, volteig, ordre, còpia, supressió, agrupació, alineació al llenç, còpia en mirall, copiar i enganxar l’estil i un fons per a icones i formes."
+  ],
+  [
+   "Fons — capes (pestanya «Fons»)",
+   "<p>El fons és una llista de <b>capes</b>, la de dalt primer: el mateix bloc «Fons» que a les altres aplicacions del lloc. La casella mostra o amaga una capa, les fletxes canvien l’ordre, la creu l’elimina, «Afegeix una capa» posa una capa nova a dalt. Fes clic en una capa per editar-la a sota.</p><ul class=\"mb-0\"><li><b>Color</b> — un farciment sòlid.</li><li><b>Degradat</b> — lineal, radial, cònic o de malla, amb tants colors com vulguis.</li><li><b>Patró</b> — punts, quadrícules, línies, bresca, ones, cercles, maó, triangles i més, amb color, mida, gruix propis i un color de fons o cap.</li><li><b>Imatge</b> — un fitxer de qualsevol format o una imatge generada (degradat, plasma, text…).</li></ul><p class=\"mb-0\">Cada capa té la seva opacitat. L’escaquer del llenç vol dir transparent.</p>"
+  ],
+  [
+   "Capes (pestanya «Capes»)",
+   "<p class=\"mb-0\">Una llista de tots els elements del logotip. Clic — selecciona; les fletxes reordenen; el cadenat protegeix de canvis accidentals; la paperera elimina. Doble clic en un nom per reanomenar la capa.</p>"
+  ],
+  [
+   "Zoom del llenç",
+   "<p class=\"mb-0\">La barra de zoom és a baix del llenç. <b>100%</b> = tot el llenç és visible (ajustat a la finestra). «+» apropa, «−» allunya (per sota del 100% és permès per allunyar més), i «ajusta» (o un clic a «100%») restaura la vista completa. En apropar, arrossega el llenç per un punt buit amb el dit/ratolí.</p>"
+  ],
+  [
+   "Desar i obrir un projecte",
+   "«Desa el projecte (.json)» a la finestra «Exporta» descarrega un fitxer amb totes les capes del logotip; guardeu-lo per continuar més tard. «Obre el projecte (.json)» a la finestra «Importa» el torna a carregar. La feina també es desa automàticament al navegador: «Restaura el treball no desat» a la finestra «Importa» la recupera. Per a una imatge final, exporteu PNG, SVG o un altre format."
+  ],
+  [
+   "Baixar el logotip final",
+   "A la finestra «Exporta» escriviu un nom de fitxer, trieu un format —PNG (transparent), PNG (amb fons), SVG (vector), PDF o un altre format d'imatge— i l'amplada i l'alçada, i premeu «Baixa». «Imprimeix» imprimeix el logotip, «Paquet (ZIP)» descarrega un arxiu amb diversos formats i mides, «Vista prèvia i baixada» mostra el logotip sobre fons diferents (transparent, blanc, fosc, avatar) i descarrega la variant triada."
+  ],
+  [
+   "Dreceres de teclat",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — elimina l’objecte seleccionat.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — duplica l’objecte.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — desfés / refés.</li><li><b>Doble clic</b> al text — edita’l directament al llenç.</li><li>Arrossega els cantons d’un objecte per redimensionar; la nansa de dalt per girar.</li></ul>"
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Pamja e ekranit",
+   "Kanavaca është djathtas (lart në telefon), paneli i mjeteve majtas (poshtë në telefon) me pesë skeda: Kanavaca, Shto, Stili/ngjyra, Sfondi dhe Shtresat. Klikoni një objekt për ta përzgjedhur; shiriti i zmadhimit është në fund të kanavacës. Zhbëj, Ribëj, Eksporto, Importo, Ditari dhe Udhëzime janë në shiritin e mjeteve lart."
+  ],
+  [
+   "Shtimi i elementeve (skeda «Shto»)",
+   "Tekst: titull, tekst i thjeshtë ose tekst rrethor; klikoni dy herë një tekst në kanavacë për ta ndryshuar. Forma, biblioteka e ikonave (Bootstrap Icons, Font Awesome, Tabler dhe Phosphor: zgjidhni një grup dhe shkruani një fjalë në anglisht), ikona të stilizuara, logo të gatshme dhe imazhi juaj."
+  ],
+  [
+   "Rregullimi i një objekti (skeda «Stili/ngjyra»)",
+   "Përzgjidhni një objekt dhe skeda tregon cilësimet e tij. Tekst: vetë teksti, shkronjat (ose skedari juaj i shkronjave), madhësia, të trasha, të pjerrëta, të nënvizuara, rreshtimi, hapësira mes shkronjave dhe lartësia e rreshtit. Çdo fushë ngjyre ka një buton ngjyre dhe një fushë për emrin e ngjyrës ImageMagick; mbushja dhe kontura mund të jenë edhe gradientë. Gjithashtu: hije, tejdukshmëri, rrotullim, pasqyrim, renditje, kopjim, fshirje, grupim, rreshtim në kanavacë, kopje pasqyre, kopjim dhe ngjitje stili dhe sfond për ikona e forma."
+  ],
+  [
+   "Sfondi — shtresa (skeda «Sfondi»)",
+   "<p>Sfondi është një listë <b>shtresash</b>, e sipërmja e para — i njëjti bllok «Sfondi» si në aplikacionet e tjera të faqes. Kutia e shfaq ose e fsheh një shtresë, shigjetat ndryshojnë radhën, kryqi e heq, «Shto një shtresë» vendos një shtresë të re sipër. Klikoni një shtresë për ta ndryshuar më poshtë.</p><ul class=\"mb-0\"><li><b>Ngjyra</b> — mbushje e plotë.</li><li><b>Gradienti</b> — linear, rrethor, konik ose rrjetë, me sa ngjyra të doni.</li><li><b>Motivi</b> — pika, rrjeta, vija, hoje, valë, rrathë, tulla, trekëndësha e të tjera, me ngjyrë, madhësi, trashësi të vetën dhe një ngjyrë sfondi ose pa të.</li><li><b>Figura</b> — një skedar i çdo formati ose e gjeneruar (gradient, plazmë, tekst…).</li></ul><p class=\"mb-0\">Çdo shtresë ka patejdukshmërinë e vet. Shahu në kanavacë do të thotë e tejdukshme.</p>"
+  ],
+  [
+   "Shtresat (skeda «Shtresat»)",
+   "<p class=\"mb-0\">Një listë e të gjithë elementeve të logos. Klik — zgjidh; shigjetat riradhisin; dryni mbron nga ndryshimet e paqëllimta; koshi fshin. Klik dyfish mbi emër për të riemërtuar shtresën.</p>"
+  ],
+  [
+   "Zmadhimi i kanavacës",
+   "<p class=\"mb-0\">Shiriti i zmadhimit është poshtë kanavacës. <b>100%</b> = e gjithë kanavaca duket (e përshtatur në dritare). «+» zmadhon, «−» zvogëlon (nën 100% lejohet për t’u larguar më shumë), dhe «përshtat» (ose klik mbi «100%») rikthen pamjen e plotë. Kur është e zmadhuar, tërhiq kanavacën nga një vend bosh me gisht/mi.</p>"
+  ],
+  [
+   "Ruajtja dhe hapja e projektit",
+   "„Ruaj projektin (.json)“ në dritaren „Eksporto“ shkarkon një skedar me të gjitha shtresat e logos; ruajeni për të vazhduar më vonë. „Hap projektin (.json)“ në dritaren „Importo“ e ngarkon përsëri. Puna ruhet edhe automatikisht në shfletues: „Rikthe punën e paruajtur“ në dritaren „Importo“ e kthen. Për një figurë përfundimtare eksportoni PNG, SVG ose një format tjetër."
+  ],
+  [
+   "Shkarkimi i logos së gatshme",
+   "Në dritaren „Eksporto“ shkruani emrin e skedarit, zgjidhni një format — PNG (transparent), PNG (me sfond), SVG (vektor), PDF ose një format tjetër figure — dhe gjerësinë e lartësinë, pastaj shtypni „Shkarko“. „Printo“ shtyp logon, „Paketë (ZIP)“ shkarkon një arkiv me disa formate dhe madhësi, „Pamja paraprake dhe shkarkimi“ tregon logon mbi sfonde të ndryshme (transparent, i bardhë, i errët, avatar) dhe shkarkon variantin e zgjedhur."
+  ],
+  [
+   "Shkurtore të tastierës",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — fshi objektin e zgjedhur.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — dyfisho objektin.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — zhbëj / ribëj.</li><li><b>Klik dyfish</b> mbi tekst — redakto drejtpërdrejt në kanavacë.</li><li>Tërhiq qoshet e një objekti për ta ripërmasuar; dorezën e sipërme për ta rrotulluar.</li></ul>"
+  ]
+ ]
+}

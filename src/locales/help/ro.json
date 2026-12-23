@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Prezentarea ecranului",
+   "Zona de lucru este în dreapta (sus pe telefon), panoul de instrumente în stânga (jos pe telefon), cu cinci file: Zonă de lucru, Adăugare, Stil/culoare, Fundal și Straturi. Faceți clic pe un obiect pentru a-l selecta; bara de zoom este în partea de jos a zonei de lucru. Anulare, Refacere, Export, Import, Jurnal și Instrucțiuni sunt în bara de instrumente de sus."
+  ],
+  [
+   "Adăugarea elementelor (fila „Adăugare”)",
+   "Text: titlu, text simplu sau text circular; faceți dublu clic pe un text din zona de lucru pentru a-l edita. Forme, biblioteca de pictograme (Bootstrap Icons, Font Awesome, Tabler și Phosphor: alegeți un set și scrieți un cuvânt în engleză), pictograme stilizate, logouri gata făcute și propria imagine."
+  ],
+  [
+   "Reglarea unui obiect (fila „Stil/culoare”)",
+   "Selectați un obiect și fila îi arată setările. Text: textul, fontul (sau propriul fișier de font), dimensiunea, aldin, cursiv, subliniat, alinierea, spațierea între litere și înălțimea rândului. Fiecare câmp de culoare are un buton de culoare și un câmp pentru un nume de culoare ImageMagick; umplerea și conturul pot fi și degradeuri. De asemenea: umbră, opacitate, rotire, oglindire, ordine, copiere, ștergere, grupare, aliniere în zona de lucru, copie în oglindă, copiere și lipire a stilului și un fundal pentru pictograme și forme."
+  ],
+  [
+   "Fundal — straturi (fila „Fundal”)",
+   "<p>Fundalul este o listă de <b>straturi</b>, cel de sus primul — același bloc „Fundal” ca în celelalte aplicații ale site-ului. Caseta arată sau ascunde un strat, săgețile schimbă ordinea, crucea îl elimină, „Adaugă un strat” pune un strat nou deasupra. Faceți clic pe un strat pentru a-l edita mai jos.</p><ul class=\"mb-0\"><li><b>Culoare</b> — o umplere uniformă.</li><li><b>Degradeu</b> — liniar, radial, conic sau tip plasă, cu oricâte culori.</li><li><b>Model</b> — puncte, grile, linii, fagure, valuri, cercuri, cărămidă, triunghiuri și altele, cu propria culoare, dimensiune, grosime și o culoare de fundal sau fără.</li><li><b>Imagine</b> — un fișier de orice format sau una generată (degradeu, plasmă, text…).</li></ul><p class=\"mb-0\">Fiecare strat are propria opacitate. Tabla de șah de pe pânză înseamnă transparent.</p>"
+  ],
+  [
+   "Straturi (fila „Straturi”)",
+   "<p class=\"mb-0\">O listă a tuturor elementelor logo-ului. Clic — selectează; săgețile reordonează; lacătul protejează de editări accidentale; coșul șterge. Dublu clic pe un nume pentru a redenumi stratul.</p>"
+  ],
+  [
+   "Zoom pe pânză",
+   "<p class=\"mb-0\">Bara de zoom este jos pe pânză. <b>100%</b> = toată pânza este vizibilă (potrivită în fereastră). „+” apropie, „−” depărtează (sub 100% este permis pentru a te depărta mai mult), iar „potrivește” (sau clic pe „100%”) readuce vederea completă. La apropiere, trage pânza dintr-un loc gol cu degetul/mouse-ul.</p>"
+  ],
+  [
+   "Salvarea și deschiderea unui proiect",
+   "„Salvează proiectul (.json)” din fereastra „Exportă” descarcă un fișier cu toate straturile siglei; păstrați-l ca să continuați mai târziu. „Deschide proiectul (.json)” din fereastra „Importă” îl încarcă înapoi. Lucrul se salvează și automat în browser: „Restaurează lucrul nesalvat” din fereastra „Importă” îl aduce înapoi. Pentru o imagine finală exportați PNG, SVG sau alt format."
+  ],
+  [
+   "Descarcă logo-ul finit",
+   "În fereastra „Exportă” introduceți un nume de fișier, alegeți un format — PNG (transparent), PNG (cu fundal), SVG (vector), PDF sau alt format de imagine — și lățimea și înălțimea, apoi apăsați „Descarcă”. „Tipărește” tipărește sigla, „Pachet (ZIP)” descarcă o arhivă cu mai multe formate și dimensiuni, „Previzualizare și descărcare” arată sigla pe fundaluri diferite (transparent, alb, închis, avatar) și descarcă varianta aleasă."
+  ],
+  [
+   "Scurtături de tastatură",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — șterge obiectul selectat.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — duplică obiectul.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — anulează / refă.</li><li><b>Dublu clic</b> pe text — editează direct pe pânză.</li><li>Trage de colțurile unui obiect pentru redimensionare; de mânerul de sus pentru rotație.</li></ul>"
+  ]
+ ]
+}

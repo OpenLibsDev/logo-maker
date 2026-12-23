@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Ekrana genel bakış",
+   "Tuval sağda (telefonda üstte), araç paneli soldadır (telefonda altta) ve beş sekmesi vardır: Tuval, Ekle, Stil/renk, Arka plan ve Katmanlar. Seçmek için bir nesneye tıklayın; yakınlaştırma çubuğu tuvalin altındadır. Geri al, Yinele, Dışa aktar, İçe aktar, Günlük ve Talimatlar üstteki araç çubuğundadır."
+  ],
+  [
+   "Öğe ekleme («Ekle» sekmesi)",
+   "Metin: başlık, düz metin veya dairesel metin; düzenlemek için tuvaldeki metne çift tıklayın. Şekiller, simge kitaplığı (Bootstrap Icons, Font Awesome, Tabler ve Phosphor: bir set seçip İngilizce bir kelime yazın), stilli simgeler, hazır logolar ve kendi görüntünüz."
+  ],
+  [
+   "Nesneyi ayarlama («Stil/renk» sekmesi)",
+   "Bir nesne seçin; sekme ayarlarını gösterir. Metin: metnin kendisi, yazı tipi (veya kendi yazı tipi dosyanız), boyut, kalın, italik, altı çizili, hizalama, harf aralığı ve satır yüksekliği. Her renk alanında bir renk düğmesi ve ImageMagick renk adı için bir alan vardır; dolgu ve kenarlık degrade de olabilir. Ayrıca: gölge, opaklık, döndürme, çevirme, sıra, kopyalama, silme, gruplama, tuvalde hizalama, ayna kopyası, stil kopyalama/yapıştırma ve simgeler ile şekiller için arka plan."
+  ],
+  [
+   "Arka plan — katmanlar («Arka plan» sekmesi)",
+   "<p>Arka plan, en üstteki önce gelmek üzere bir <b>katman</b> listesidir — sitedeki diğer uygulamalardaki aynı «Arka plan» bloğu. Onay kutusu katmanı gösterir veya gizler, oklar sırayı değiştirir, çarpı katmanı kaldırır, «Katman ekle» en üste yeni bir katman koyar. Aşağıda düzenlemek için bir katmana tıklayın.</p><ul class=\"mb-0\"><li><b>Renk</b> — düz dolgu.</li><li><b>Gradyan</b> — doğrusal, dairesel, konik veya ağ, istediğiniz sayıda renkle.</li><li><b>Desen</b> — noktalar, ızgaralar, çizgiler, petek, dalgalar, daireler, tuğla, üçgenler ve diğerleri; kendi rengi, boyutu, kalınlığı ve bir zemin rengiyle ya da zeminsiz.</li><li><b>Resim</b> — her biçimde bir dosya ya da üretilmiş bir resim (gradyan, plazma, metin…).</li></ul><p class=\"mb-0\">Her katmanın kendi opaklığı vardır. Tuvaldeki dama deseni saydam demektir.</p>"
+  ],
+  [
+   "Katmanlar («Katmanlar» sekmesi)",
+   "<p class=\"mb-0\">Logonun tüm öğelerinin listesi. Tıklama — seç; oklar — sırayı değiştir; kilit — yanlışlıkla düzenlemeye karşı koru; çöp kutusu — sil. Katmanı yeniden adlandırmak için ada çift tıklayın.</p>"
+  ],
+  [
+   "Tuval yakınlaştırma",
+   "<p class=\"mb-0\">Yakınlaştırma çubuğu tuvalin altındadır. <b>100%</b> = tüm tuval görünür (pencereye sığdırılmış). «+» yakınlaştırır, «−» uzaklaştırır (daha fazla uzaklaşmak için %100'ün altına izin verilir) ve «sığdır» (veya «100%»'e tıklama) tam görünümü geri getirir. Yakınken tuvali boş bir yerden parmak/fare ile sürükleyin.</p>"
+  ],
+  [
+   "Projeyi kaydetme ve açma",
+   "“Dışa aktar” penceresindeki “Projeyi kaydet (.json)” logonun tüm katmanlarını içeren bir dosya indirir; daha sonra devam etmek için saklayın. “İçe aktar” penceresindeki “Projeyi aç (.json)” onu geri yükler. Çalışmanız tarayıcıda otomatik olarak da kaydedilir: “İçe aktar” penceresindeki “Kaydedilmemiş çalışmayı geri yükle” onu geri getirir. Bitmiş bir resim için PNG, SVG veya başka bir biçimde dışa aktarın."
+  ],
+  [
+   "Hazır logoyu indirme",
+   "“Dışa aktar” penceresinde bir dosya adı girin, bir biçim — PNG (saydam), PNG (arka planlı), SVG (vektör), PDF veya başka bir resim biçimi — ile genişlik ve yüksekliği seçin, sonra “İndir” düğmesine basın. “Yazdır” logoyu yazdırır, “Paket (ZIP)” birkaç biçim ve boyut içeren bir arşiv indirir, “Önizleme ve indirme” logoyu farklı arka planlarda (şeffaf, beyaz, koyu, avatar) gösterir ve seçileni indirir."
+  ],
+  [
+   "Klavye kısayolları",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — seçili nesneyi sil.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — nesneyi çoğalt.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — geri al / yinele.</li><li><b>Çift tıklama</b> metne — doğrudan tuvalde düzenle.</li><li>Yeniden boyutlandırmak için nesnenin köşelerini sürükleyin; döndürmek için üstteki tutamacı.</li></ul>"
+  ]
+ ]
+}

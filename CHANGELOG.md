@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- New: `getBackground()`, `printLogo()` and `resetHistory()`; `loadProject(obj, { silent: true })` writes no journal line. SVG text is saved as outlines (font-forge 1.1.0).
+- The app in the package: its interface (`src/logo-maker_ui.js`, `import { init } from "@openlibsdev/logo-maker/ui"`), its HTML template (`src/logo-maker_tpl.html`), styles and texts in 29 languages, a demo page (`demo/index.html`) and types (`ui.d.ts`). `init({ template })` takes a template of your own. The app is built on [`@openlibsdev/app-kit`](https://github.com/OpenLibsDev/app-kit).
+- Release notes: https://openlibs.dev/en/blog/library-updates-1-1-0/#logo-maker
+
 ## 1.0.1
 
 - New text (the heading and the slogan) now uses font-forge's default family for the page's language (Zakon Text or DejaVu Sans) instead of a fixed font; requires @openlibsdev/font-forge 1.0.1.

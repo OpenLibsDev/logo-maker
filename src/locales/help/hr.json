@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Pregled zaslona",
+   "Platno je desno (na mobitelu gore), ploča s alatima lijevo (na mobitelu dolje) s pet kartica: Platno, Dodaj, Stil/boja, Pozadina i Slojevi. Kliknite objekt da ga odaberete; traka za zumiranje je na dnu platna. Poništi, Ponovi, Izvoz, Uvoz, Dnevnik i Upute su na alatnoj traci gore."
+  ],
+  [
+   "Dodavanje elemenata (kartica „Dodaj”)",
+   "Tekst: naslov, običan ili kružni tekst; dvostrukim klikom na tekst na platnu otvarate uređivanje. Oblici, biblioteka ikona (Bootstrap Icons, Font Awesome, Tabler i Phosphor: odaberite skup i upišite riječ na engleskom), stilizirane ikone, gotovi logotipi i vlastita slika."
+  ],
+  [
+   "Podešavanje objekta (kartica „Stil/boja”)",
+   "Odaberite objekt i kartica prikazuje njegove postavke. Tekst: sam tekst, font (ili vlastita datoteka fonta), veličina, podebljano, kurziv, podcrtano, poravnanje, razmak slova i visina retka. Svako polje boje ima gumb za boju i polje za naziv boje ImageMagick; ispuna i obrub mogu biti i prijelazi. Također: sjena, prozirnost, rotacija, zrcaljenje, redoslijed, kopiranje, brisanje, grupiranje, poravnanje na platnu, zrcalna kopija, kopiranje i lijepljenje stila te podloga za ikone i oblike."
+  ],
+  [
+   "Pozadina — slojevi (kartica „Pozadina“)",
+   "<p>Pozadina je popis <b>slojeva</b>, gornji prvi — isti blok „Pozadina“ kao u drugim aplikacijama stranice. Kvačica prikazuje ili skriva sloj, strelice mijenjaju redoslijed, križić ga uklanja, „Dodaj sloj“ stavlja novi sloj na vrh. Kliknite sloj da ga uredite ispod.</p><ul class=\"mb-0\"><li><b>Boja</b> — puna ispuna.</li><li><b>Prijelaz</b> — linearni, radijalni, konusni ili mrežni, s bilo kojim brojem boja.</li><li><b>Uzorak</b> — točke, mreže, linije, saće, valovi, krugovi, cigla, trokuti i drugo, s vlastitom bojom, veličinom, debljinom i bojom pozadine ili bez nje.</li><li><b>Slika</b> — datoteka bilo kojeg formata ili generirana (prijelaz, plazma, tekst…).</li></ul><p class=\"mb-0\">Svaki sloj ima vlastitu prozirnost. Šahovnica na platnu znači prozirno.</p>"
+  ],
+  [
+   "Slojevi (kartica „Slojevi“)",
+   "<p class=\"mb-0\">Popis svih elemenata logotipa. Klik — odaberi; strelice — promijeni redoslijed; lokot — zaštiti od slučajnih izmjena; koš — izbriši. Dvoklik na naziv — preimenuj sloj.</p>"
+  ],
+  [
+   "Zumiranje platna",
+   "<p class=\"mb-0\">Traka zumiranja je na dnu platna. <b>100%</b> = cijelo platno je vidljivo (prilagođeno prozoru). „+“ uvećava, „−“ umanjuje (ispod 100% je dopušteno za veće udaljavanje), a „prilagodi“ (ili klik na „100%“) vraća cijeli prikaz. Uz uvećanje povucite platno za prazno mjesto prstom/mišem.</p>"
+  ],
+  [
+   "Spremanje i otvaranje projekta",
+   "„Spremi projekt (.json)“ u prozoru „Izvoz“ preuzima datoteku sa svim slojevima logotipa; sačuvajte je da biste nastavili kasnije. „Otvori projekt (.json)“ u prozoru „Uvoz“ ponovno je učitava. Rad se također automatski sprema u pregledniku: „Vrati nespremljeni rad“ u prozoru „Uvoz“ vraća ga. Za gotovu sliku izvezite PNG, SVG ili drugi format."
+  ],
+  [
+   "Preuzimanje gotovog logotipa",
+   "U prozoru „Izvoz“ upišite naziv datoteke, odaberite format — PNG (prozirno), PNG (s pozadinom), SVG (vektor), PDF ili neki drugi format slike — te širinu i visinu, pa pritisnite „Preuzmi“. „Ispis“ ispisuje logotip, „Paket (ZIP)“ preuzima arhivu s više formata i veličina, „Pregled i preuzimanje“ prikazuje logotip na različitim pozadinama (prozirna, bijela, tamna, avatar) i preuzima odabranu inačicu."
+  ],
+  [
+   "Tipkovnički prečaci",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — izbriši odabrani objekt.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — dupliciraj objekt.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — poništi / ponovi.</li><li><b>Dvoklik</b> na tekst — uredi izravno na platnu.</li><li>Povucite kutove objekta za promjenu veličine; gornju ručku za rotaciju.</li></ul>"
+  ]
+ ]
+}

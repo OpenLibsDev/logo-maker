@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Vista general de la pantalla",
+   "El lienzo está a la derecha (arriba en un teléfono) y el panel de herramientas a la izquierda (abajo en un teléfono), con cinco pestañas: Lienzo, Añadir, Estilo/color, Fondo y Capas. Haz clic en un objeto para seleccionarlo; la barra de zoom está en la parte inferior del lienzo. Deshacer, Rehacer, Exportar, Importar, Diario e Instrucciones están en la barra de herramientas superior."
+  ],
+  [
+   "Añadir elementos (pestaña «Añadir»)",
+   "Texto: título, texto normal o texto circular; haz doble clic en un texto del lienzo para editarlo. Formas, la biblioteca de iconos (Bootstrap Icons, Font Awesome, Tabler y Phosphor: elige un conjunto y escribe una palabra en inglés), iconos con estilo, logotipos listos y tu propia imagen."
+  ],
+  [
+   "Ajustar un objeto (pestaña «Estilo/color»)",
+   "Selecciona un objeto y la pestaña muestra sus ajustes. Texto: el texto, la fuente (o tu propio archivo de fuente), el tamaño, negrita, cursiva, subrayado, la alineación, el espaciado entre letras y la altura de línea. Cada campo de color tiene un botón de color y un campo para un nombre de color de ImageMagick; el relleno y el contorno también pueden ser degradados. Además: sombra, opacidad, rotación, volteo, orden, copiar, eliminar, agrupar, alinear en el lienzo, copia en espejo, copiar y pegar estilo y un fondo para iconos y formas."
+  ],
+  [
+   "Fondo — capas (pestaña «Fondo»)",
+   "<p>El fondo es una lista de <b>capas</b>, la superior primero: el mismo bloque «Fondo» que en las demás aplicaciones del sitio. La casilla muestra u oculta una capa, las flechas cambian el orden, la cruz la quita, «Añadir una capa» pone una capa nueva encima. Haz clic en una capa para editarla abajo.</p><ul class=\"mb-0\"><li><b>Color</b> — un relleno sólido.</li><li><b>Degradado</b> — lineal, radial, cónico o de malla, con cualquier número de colores.</li><li><b>Patrón</b> — puntos, cuadrículas, líneas, panal, ondas, círculos, ladrillo, triángulos y más, con su color, tamaño, grosor y un color de fondo o ninguno.</li><li><b>Imagen</b> — un archivo de cualquier formato o una generada (degradado, plasma, texto…).</li></ul><p class=\"mb-0\">Cada capa tiene su propia opacidad. El tablero de ajedrez en el lienzo significa transparente.</p>"
+  ],
+  [
+   "Capas (pestaña «Capas»)",
+   "<p class=\"mb-0\">Una lista de todos los elementos del logo. Clic para seleccionar; las flechas reordenan; el candado protege de ediciones accidentales; la papelera elimina. Doble clic en un nombre para renombrar la capa.</p>"
+  ],
+  [
+   "Zoom del lienzo",
+   "<p class=\"mb-0\">La barra de zoom está en la parte inferior del lienzo. <b>100%</b> = todo el lienzo es visible (ajustado a la ventana). «+» acerca, «−» aleja (se permite por debajo del 100% para alejar más), y «ajustar» (o un clic en «100%») restaura la vista completa. Al acercar, arrastra el lienzo por un punto vacío con el dedo/ratón.</p>"
+  ],
+  [
+   "Guardar y abrir un proyecto",
+   "«Guardar proyecto (.json)» en la ventana «Exportar» descarga un archivo con todas las capas de su logotipo; guárdelo para continuar más tarde. «Abrir proyecto (.json)» en la ventana «Importar» lo vuelve a cargar. Su trabajo también se guarda automáticamente en el navegador: «Restaurar el trabajo no guardado» en la ventana «Importar» lo recupera. Para una imagen final, exporte PNG, SVG u otro formato."
+  ],
+  [
+   "Descargar el logo final",
+   "En la ventana «Exportar» escriba un nombre de archivo, elija un formato —PNG (transparente), PNG (con fondo), SVG (vector), PDF u otro formato de imagen— y el ancho y el alto, y pulse «Descargar». «Imprimir» imprime el logotipo, «Paquete (ZIP)» descarga un archivo con varios formatos y tamaños, «Vista previa y descarga» muestra el logotipo sobre distintos fondos (transparente, blanco, oscuro, avatar) y descarga la variante elegida."
+  ],
+  [
+   "Atajos de teclado",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — eliminar el objeto seleccionado.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — duplicar el objeto.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — deshacer / rehacer.</li><li><b>Doble clic</b> en el texto — editarlo directamente en el lienzo.</li><li>Arrastra las esquinas de un objeto para escalar; el tirador superior para rotar.</li></ul>"
+  ]
+ ]
+}

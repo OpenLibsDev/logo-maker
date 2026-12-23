@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Gambaran layar",
+   "Kanvas ada di kanan (di atas pada ponsel), panel alat di kiri (di bawah pada ponsel) dengan lima tab: Kanvas, Tambah, Gaya/warna, Latar dan Lapisan. Klik objek untuk memilihnya; bilah zoom ada di bagian bawah kanvas. Urungkan, Ulangi, Ekspor, Impor, Jurnal dan Petunjuk ada di bilah alat atas."
+  ],
+  [
+   "Menambahkan elemen (tab “Tambah”)",
+   "Teks: judul, teks biasa atau teks melingkar; klik dua kali teks di kanvas untuk menyuntingnya. Bentuk, pustaka ikon (Bootstrap Icons, Font Awesome, Tabler dan Phosphor: pilih set dan ketik kata dalam bahasa Inggris), ikon bergaya, logo siap pakai dan gambar Anda sendiri."
+  ],
+  [
+   "Mengatur objek (tab “Gaya/warna”)",
+   "Pilih objek dan tab menampilkan pengaturannya. Teks: teksnya, fon (atau berkas fon Anda sendiri), ukuran, tebal, miring, garis bawah, perataan, jarak huruf dan tinggi baris. Setiap kolom warna punya tombol warna dan kolom untuk nama warna ImageMagick; isian dan garis tepi juga bisa berupa gradien. Juga: bayangan, opasitas, rotasi, cermin, urutan, salin, hapus, kelompokkan, ratakan di kanvas, salinan cermin, salin dan tempel gaya serta latar untuk ikon dan bentuk."
+  ],
+  [
+   "Latar — lapisan (tab «Latar»)",
+   "<p>Latar adalah daftar <b>lapisan</b>, yang teratas lebih dulu — blok «Latar» yang sama seperti di aplikasi lain di situs ini. Kotak centang menampilkan atau menyembunyikan lapisan, panah mengubah urutan, tanda silang menghapusnya, «Tambah lapisan» menaruh lapisan baru di atas. Klik lapisan untuk menyuntingnya di bawah.</p><ul class=\"mb-0\"><li><b>Warna</b> — isian padat.</li><li><b>Gradien</b> — linear, radial, kerucut, atau jaring, dengan berapa pun warna.</li><li><b>Pola</b> — titik, kisi, garis, sarang lebah, gelombang, lingkaran, bata, segitiga, dan lainnya, dengan warna, ukuran, ketebalan sendiri serta warna latar atau tanpa.</li><li><b>Gambar</b> — berkas format apa pun atau gambar hasil buatan (gradien, plasma, teks…).</li></ul><p class=\"mb-0\">Setiap lapisan punya opasitas sendiri. Papan catur di kanvas berarti transparan.</p>"
+  ],
+  [
+   "Lapisan (tab «Lapisan»)",
+   "<p class=\"mb-0\">Daftar semua elemen logo. Klik — pilih; panah — ubah urutan; gembok — lindungi dari perubahan tak sengaja; tempat sampah — hapus. Klik dua kali nama untuk mengganti nama lapisan.</p>"
+  ],
+  [
+   "Zoom kanvas",
+   "<p class=\"mb-0\">Bilah zoom ada di bawah kanvas. <b>100%</b> = seluruh kanvas terlihat (dipaskan ke jendela). «+» memperbesar, «−» memperkecil (di bawah 100% diizinkan untuk menjauh lebih banyak), dan «paskan» (atau klik «100%») mengembalikan tampilan penuh. Saat diperbesar, seret kanvas di area kosong dengan jari/tetikus.</p>"
+  ],
+  [
+   "Menyimpan dan membuka proyek",
+   "“Simpan proyek (.json)” di jendela “Ekspor” mengunduh file berisi semua lapisan logo Anda; simpan untuk melanjutkan nanti. “Buka proyek (.json)” di jendela “Impor” memuatnya kembali. Pekerjaan Anda juga disimpan otomatis di peramban: “Pulihkan pekerjaan yang belum disimpan” di jendela “Impor” mengembalikannya. Untuk gambar jadi, ekspor ke PNG, SVG, atau format lain."
+  ],
+  [
+   "Mengunduh logo jadi",
+   "Di jendela “Ekspor”, masukkan nama file, pilih format — PNG (transparan), PNG (dengan latar), SVG (vektor), PDF, atau format gambar lain — serta lebar dan tinggi, lalu tekan “Unduh”. “Cetak” mencetak logo, “Paket (ZIP)” mengunduh arsip berisi beberapa format dan ukuran, “Pratinjau dan unduh” menampilkan logo pada berbagai latar (transparan, putih, gelap, avatar) dan mengunduh pilihan Anda."
+  ],
+  [
+   "Pintasan keyboard",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — hapus objek terpilih.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — gandakan objek.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — urungkan / ulangi.</li><li><b>Klik dua kali</b> pada teks — edit langsung di kanvas.</li><li>Seret sudut objek untuk mengubah ukuran; pegangan atas untuk memutar.</li></ul>"
+  ]
+ ]
+}

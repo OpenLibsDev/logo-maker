@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Overview of the screen",
+   "The canvas is on the right (on top on a phone), the tool panel on the left (below on a phone) with five tabs: Canvas, Add, Style/color, Background and Layers. Click an object to select it; the zoom bar is at the bottom of the canvas. Undo, Redo, Export, Import, Journal and Instructions are in the toolbar at the top."
+  ],
+  [
+   "Add elements (the “Add” tab)",
+   "Text: heading, plain text or circular text; double-click text on the canvas to edit it. Shapes, the icon library (Bootstrap Icons, Font Awesome, Tabler and Phosphor: pick a set and type an English word), styled icons, ready-made logos and your own image."
+  ],
+  [
+   "Adjust an object (the “Style/color” tab)",
+   "Select an object and the tab shows its settings. Text: the text, font (or your own font file), size, bold, italic, underline, alignment, letter spacing and line height. Every color field has a color button and a field for an ImageMagick color name; fill and stroke can also be gradients. Also: shadow, opacity, rotation, flip, order, copy, delete, group, align on the canvas, mirror copy, copy/paste style and a backing for icons and shapes."
+  ],
+  [
+   "Background — layers (the “Background” tab)",
+   "<p>The background is a list of <b>layers</b>, the top one first — the same “Background” block as in the other apps of the site. The checkbox shows or hides a layer, the arrows change the order, the cross removes it, “Add a layer” puts a new layer on top. Click a layer to edit it below.</p><ul class=\"mb-0\"><li><b>Color</b> — a solid fill.</li><li><b>Gradient</b> — linear, radial, conic or mesh, any number of colors.</li><li><b>Pattern</b> — dots, grids, lines, honeycomb, waves, circles, brick, triangles and more, with its own color, size, thickness and a background color or none.</li><li><b>Picture</b> — a file of any format, or one generated (gradient, plasma, text…).</li></ul><p class=\"mb-0\">Every layer has its own opacity. The checkerboard on the canvas means transparent.</p>"
+  ],
+  [
+   "Layers (the “Layers” tab)",
+   "<p class=\"mb-0\">A list of every element in the logo. Click to select; the arrows reorder; the lock protects from accidental edits; the trash removes. Double-click a name to rename the layer.</p>"
+  ],
+  [
+   "Canvas zoom",
+   "<p class=\"mb-0\">The zoom bar is at the bottom of the canvas. <b>100%</b> = the whole canvas is visible (fitted into the window). “+” zooms in, “−” zooms out (below 100% is allowed, to zoom out further), and “fit” (or clicking the “100%” label) returns the full view. When zoomed in, drag the canvas by an empty spot with your finger/mouse.</p>"
+  ],
+  [
+   "Save and open a project",
+   "“Save project (.json)” in the “Export” window downloads a file with all layers of your logo; keep it to continue later. “Open project (.json)” in the “Import” window loads it back. Your work is also saved in the browser automatically: “Restore unsaved work” in the “Import” window brings it back. For a finished picture, export PNG, SVG or another format."
+  ],
+  [
+   "Download the finished logo",
+   "In the “Export” window enter a file name, choose a format — PNG (transparent), PNG (with background), SVG (vector), PDF or one of the other image formats — and the width and height, then press “Download”. “Print” prints the logo, “Bundle (ZIP)” downloads an archive with several formats and sizes, “Preview and download” shows the logo on different backgrounds (transparent, white, dark, avatar) and downloads the chosen one."
+  ],
+  [
+   "Keyboard shortcuts",
+   "<ul class=\"mb-0\"><li><kbd>Delete</kbd> / <kbd>Backspace</kbd> — delete the selected object.</li><li><kbd>Ctrl</kbd> + <kbd>D</kbd> — duplicate the object.</li><li><kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> — undo / redo.</li><li><b>Double-click</b> text — edit it right on the canvas.</li><li>Drag an object's corners to scale; the top handle to rotate.</li></ul>"
+  ]
+ ]
+}

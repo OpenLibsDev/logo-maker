@@ -1,9 +1,10 @@
-// Type definitions for @openlibsdev/logo-maker 1.0.1
-// Generated from the library's own exports by tools/build_repos.py. Documentation: https://openlibs.dev/en/lib/logo-maker/
+// Type definitions for @openlibsdev/logo-maker 1.1.0: the library (src/logo-maker.js).
+// Made from the library's own exports. Documentation: https://openlibs.dev/en/lib/logo-maker/
+
 /** Logo editor engine on Fabric.js: text, curved text, shapes, 200 000+ icons, templates, gradients and patterns, layers, undo, export to SVG, PNG, PDF and ZIP with all sizes. */
 declare const LogoMaker: {
   /** Name and version of the library: {name, version}. */
-  readonly APP: Record<string, any>;
+  readonly APP: { readonly name: string; readonly version: string; readonly created?: string; readonly [key: string]: any };
   /** Adds text along an arc. */
   readonly addCurvedText: () => any;
   /** Adds a font from a file (TTF, OTF, WOFF, WOFF2) and puts it on the selected text; resolves to the family name. */
@@ -50,8 +51,8 @@ declare const LogoMaker: {
   readonly exportPDFBlob: () => Promise<any>;
   /** Logo as a PNG data URL. */
   readonly exportPNG: (size?: any, transparent?: any) => Promise<any>;
-  /** Logo as SVG. */
-  readonly exportSVG: (size?: any) => any;
+  /** The logo as a real vector SVG (a Promise of the markup): the background as SVG shapes, the text as outlines of the font's glyphs. */
+  readonly exportSVG: (size?: any) => Promise<any>;
   /** ZIP with all sizes and formats. */
   readonly exportZipBlob: () => Promise<any>;
   /** Finds a named color by its name in the given language ("dark blue" → #00008b). */
@@ -66,6 +67,8 @@ declare const LogoMaker: {
   readonly flipV: () => any;
   /** Font families that can be used: the built-in ones and those added. */
   readonly fonts: () => any;
+  /** The current background, as setBackground took it (an ImageForge.Background description). */
+  readonly getBackground: () => any;
   /** Lists the layers. */
   readonly getLayers: () => any;
   /** What is selected and how it looks (text, font, fill, stroke, shadow, badge colors, …), for filling in the panels; {has:false} when nothing is. */
@@ -83,7 +86,7 @@ declare const LogoMaker: {
   /** Ids of the icon categories (for the category filter). */
   readonly iconCategories: () => any;
   /** Names of the icons of a set, filtered by category and search text: {lib, faStyle, category, filter}. */
-  readonly iconList: (options?: any, faStyle?: any, category?: any, filter?: any) => any;
+  readonly iconList: (options?: { lib?: any; faStyle?: any; category?: any; filter?: any; }) => any;
   /** Icon set prefix for a library and style (Font Awesome solid, regular, brands). */
   readonly iconPrefix: (lib?: any, style?: any) => any;
   /** An icon of a loaded set as SVG markup in a color; null when it is not there. */
@@ -104,8 +107,8 @@ declare const LogoMaker: {
   readonly listExportFormats: () => Promise<any>;
   /** Lists the named colors with their names in the given language. */
   readonly listNamedColors: (lang?: any) => Promise<any>;
-  /** Opens a project. */
-  readonly loadProject: (obj?: any) => any;
+  /** Opens a project made by projectJSON(); {silent: true} writes no Journal line. Resolves when it is on the canvas. */
+  readonly loadProject: (obj?: any, opts?: any) => any;
   /** Code of the interface language loaded now. */
   readonly locale: () => any;
   /** Adds a line to the log (type "err" for an error) and sends it with the "log" event. */
@@ -132,12 +135,16 @@ declare const LogoMaker: {
   readonly patterns: () => any;
   /** Preview variants for composeVariant, with the text key of each name. */
   readonly previewKinds: () => any;
+  /** Opens the browser's print dialog with the logo, twice its size, on its background over white paper ("Save as PDF" is there too); {title} is the printed document's name. Resolves when the dialog closes. */
+  readonly printLogo: (opts?: any) => Promise<any>;
   /** Project as JSON. */
   readonly projectJSON: () => any;
   /** Redo. */
   readonly redo: () => any;
   /** Renames the layer with this id. */
   readonly renameLayer: (id?: any, name?: any) => any;
+  /** Makes the current logo the start of the history: nothing to undo yet (for a page that has just put in its first content). */
+  readonly resetHistory: () => any;
   /** Interface languages written right to left. */
   readonly rtl: () => any;
   /** Selects the layer with this id. */
@@ -218,3 +225,4 @@ declare const LogoMaker: {
   readonly zoomOut: () => any;
 };
 export default LogoMaker;
+

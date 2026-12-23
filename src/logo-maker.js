@@ -131,6 +131,13 @@ function ensureCanvasVisible(){
   if(r.top > vh-80 || r.bottom < 60){ el.scrollIntoView({ behavior:'auto', block:'nearest' }); }
 }
 function tagId(o){ if(o && !o.__lmid) o.__lmid = ++_lmid; return o; }
+// after a project or a step of the history is loaded: the saved ids stay and the counter goes past them, so that a new
+// object never takes one in use; an object without one, or with one another object has (a project saved before), takes a new one
+function tagLoaded(){
+  const objs = canvas.getObjects(), seen = new Set();
+  objs.forEach(o => { if(o.__lmid > _lmid) _lmid = o.__lmid; });
+  objs.forEach(o => { if(!o.__lmid || seen.has(o.__lmid)) o.__lmid = ++_lmid; seen.add(o.__lmid); o.setCoords(); });
+}
 function add(o){
   tagId(o);
   canvas.add(o); keepArtboardBack(); canvas.setActiveObject(o); canvas.requestRenderAll();
@@ -839,7 +846,7 @@ function deleteActive(){ canvas.getActiveObjects().forEach(o=>canvas.remove(o));
 function duplicateActive(){ const o=getActive(); if(!o)return; o.clone(cl=>{ cl.set({left:o.left+20, top:o.top+20}); add(cl); }); }
 
 /* ============ LAYERS ============ */
-function layerObj(id){ return canvas.getObjects().find(o => o.__lmid === id); }
+function layerObj(id){ return canvas.getObjects().find(o => o.__lmid === id && !o.isArtboard && !o.excludeFromExport); }   // a row never acts on the artboard or a guide
 function getLayers(){
   const objs = canvas.getObjects().filter(o => !o.excludeFromExport && !o.isArtboard).slice().reverse();
   const active = getActive();
@@ -1013,7 +1020,7 @@ function adoptArtboardSize(){
 // opts.silent: no journal line (the page writes its own)
 function loadProject(obj, opts){
   return new Promise(resolve => {
-    canvas.loadFromJSON(obj, () => { reacquireArtboard(); adoptArtboardSize(); restoreBackground(obj); canvas.getObjects().forEach(o=>{ tagId(o); o.setCoords(); }); sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); if(!(opts && opts.silent)) log(tr('j_project_loaded')); snapshot(); resolve(); });
+    canvas.loadFromJSON(obj, () => { reacquireArtboard(); adoptArtboardSize(); restoreBackground(obj); tagLoaded(); sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); if(!(opts && opts.silent)) log(tr('j_project_loaded')); snapshot(); resolve(); });
   });
 }
 function clearCanvas(){
@@ -1092,7 +1099,7 @@ function reacquireArtboard(){
 }
 function restoreState(json){
   restoring = true;
-  canvas.loadFromJSON(json, () => { reacquireArtboard(); const ow=W, oh=H; adoptArtboardSize(); restoreBackground(json); canvas.getObjects().forEach(o=>{ tagId(o); o.setCoords(); }); if(W!==ow || H!==oh) sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); restoring=false; emit('history', { canUndo: hidx>0, canRedo: hidx<history.length-1 }); fitArtboard(); });
+  canvas.loadFromJSON(json, () => { reacquireArtboard(); const ow=W, oh=H; adoptArtboardSize(); restoreBackground(json); tagLoaded(); if(W!==ow || H!==oh) sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); restoring=false; emit('history', { canUndo: hidx>0, canRedo: hidx<history.length-1 }); fitArtboard(); });
 }
 // the current state becomes the start of the history (nothing to undo yet): for a page once its first content is in
 function resetHistory(){ clearTimeout(snapTimer); history = [projectJSON()]; hidx = 0; emit('history', { canUndo:false, canRedo:false }); }

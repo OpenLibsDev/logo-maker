@@ -2,7 +2,7 @@
 
 ## 1.1.0
 
-- New: `getBackground()`, `printLogo()` and `resetHistory()`; `loadProject(obj, { silent: true })` writes no journal line. SVG text is saved as outlines (font-forge 1.1.0).
+- New: `getBackground()`, `printLogo()` and `resetHistory()`; `loadProject(obj, { silent: true })` writes no journal line. SVG text is saved as outlines (font-forge 1.1.0). Fixed: after `loadProject()` a new object could get the `id` of a loaded one, so `deleteLayer()`, `selectLayer()` and the other layer calls acted on another object; the ids from `getLayers()` are now unique.
 - The app in the package: its interface (`src/logo-maker_ui.js`, `import { init } from "@openlibsdev/logo-maker/ui"`), its HTML template (`src/logo-maker_tpl.html`), styles and texts in 29 languages, a demo page (`demo/index.html`) and types (`ui.d.ts`). `init({ template })` takes a template of your own. The app is built on [`@openlibsdev/app-kit`](https://github.com/OpenLibsDev/app-kit).
 - Release notes: https://openlibs.dev/en/blog/library-updates-1-1-0/#logo-maker
 

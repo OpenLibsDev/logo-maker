@@ -63,7 +63,7 @@
 .tpl-card { cursor: pointer; transition: .15s; overflow: hidden; }
 .tpl-card:hover, .tpl-card:focus-visible { transform: translateY(-3px); border-color: var(--bs-primary) !important; }
 .tpl-thumb { height: 90px; display: flex; align-items: center; justify-content: center; background: #f8fafc; }
-.tpl-img { max-height: 80px; }
+.tpl-img { display: block; width: 80px; max-width: 100%; height: auto; aspect-ratio: 1; }
 
 /* layers: the selected object is marked */
 .layer { cursor: pointer; }

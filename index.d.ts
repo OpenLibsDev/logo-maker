@@ -41,6 +41,8 @@ declare const LogoMaker: {
   readonly deleteActive: () => any;
   /** Deletes the layer with this id. */
   readonly deleteLayer: (id?: any) => any;
+  /** Draws the small picture of a template into a <canvas> of the page (its width and height are the pixels); nothing is read back from the canvas. Resolves to the canvas. */
+  readonly drawTemplateThumb: (id?: any, canvasEl?: any) => any;
   /** Adds a copy of the selected object, slightly moved. */
   readonly duplicate: () => any;
   /** Loads the names and drawings of an icon set (or of every set without an argument); resolves when they are there. */

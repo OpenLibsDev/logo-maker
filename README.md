@@ -87,6 +87,7 @@ Some files are loaded only when they are needed (`@imagemagick/magick-wasm`, `@i
 - `LogoMaker.copyStyle()` — Remembers the look of the selected object (fill, stroke, opacity, shadow, font); false when nothing is selected.
 - `LogoMaker.deleteActive()` — Deletes the selected objects.
 - `LogoMaker.deleteLayer(id)` — Deletes the layer with this id.
+- `LogoMaker.drawTemplateThumb(id, canvasEl)` — Draws the small picture of a template into a <canvas> of the page (its width and height are the pixels); nothing is read back from the canvas. Resolves to the canvas.
 - `LogoMaker.duplicate()` — Adds a copy of the selected object, slightly moved.
 - `LogoMaker.ensureIconData(prefix)` — Loads the names and drawings of an icon set (or of every set without an argument); resolves when they are there.
 - `LogoMaker.exportBlob(size, transparent, mime, quality)` — Logo as a file in any format.

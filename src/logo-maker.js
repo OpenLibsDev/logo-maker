@@ -630,18 +630,37 @@ function applyTemplate(id){
     log(tr('j_logo_add') + tr(t.key) + ' (' + objs.length + ')');
   }).catch(e => log(tr('j_logo_err') + e, 'err'));
 }
-function templateThumb(id){
-  const t = TEMPLATES.find(x => x.id === id); if(!t) return Promise.reject();
-  const S=120, s=0.34;
-  return t.make(S/2, S/2, s).then(objs => {
-    const el = document.createElement('canvas'); el.width=S; el.height=S;
-    const sc = new fabric.StaticCanvas(el, { width:S, height:S, backgroundColor:'#f8fafc' });
-    objs.filter(Boolean).forEach(o => sc.add(o));
-    sc.renderAll();
-    const url = sc.toDataURL({ format:'png' });
-    if(sc.dispose) sc.dispose();
-    return url;
+/* The small picture of a template, drawn into a <canvas> of the page (its width and height are the pixels): the page
+   shows that canvas itself, so no picture is read back from a canvas (what browsers take for fingerprinting). The fonts of
+   its texts are loaded first (at most 4 s). Resolves to the canvas. */
+function drawTemplateThumb(id, canvasEl){
+  const t = TEMPLATES.find(x => x.id === id);
+  if(!t) return Promise.reject(new Error('logo-maker: no template ' + id));
+  if(!canvasEl || !canvasEl.getContext) return Promise.reject(new Error('logo-maker: drawTemplateThumb needs a <canvas>'));
+  const S = Math.min(canvasEl.width, canvasEl.height);
+  return t.make(S/2, S/2, 0.34 * S / 120).then(objs => {
+    objs = objs.filter(Boolean);
+    const texts = objs.filter(o => typeof o.fontFamily === 'string' && o.initDimensions);
+    const heavy = w => w === 'bold' || +w >= 600;
+    const fonts = Promise.all(texts.map(o => FontForge.useFamily(o.fontFamily, { bold: heavy(o.fontWeight) }).catch(() => {})));
+    return Promise.race([fonts, new Promise(r => setTimeout(r, 4000))]).then(() => {
+      texts.forEach(o => { if(fabric.util.clearFabricFontCache) fabric.util.clearFabricFontCache(o.fontFamily); o.initDimensions(); o.setCoords(); });
+      const work = document.createElement('canvas'); work.width = S; work.height = S;
+      const sc = new fabric.StaticCanvas(work, { width:S, height:S, backgroundColor:'#f8fafc', enableRetinaScaling:false, renderOnAddRemove:false });
+      objs.forEach(o => sc.add(o));
+      sc.renderAll();
+      const x = canvasEl.getContext('2d');
+      x.clearRect(0, 0, canvasEl.width, canvasEl.height);
+      x.drawImage(work, Math.round((canvasEl.width - S) / 2), Math.round((canvasEl.height - S) / 2));
+      if(sc.dispose) sc.dispose();
+      return canvasEl;
+    });
   });
+}
+/* The same picture (120 pixels) as a PNG data URL, for a page that wants an image. */
+function templateThumb(id){
+  const el = document.createElement('canvas'); el.width = el.height = 120;
+  return drawTemplateThumb(id, el).then(c => c.toDataURL('image/png'));
 }
 
 /* ============ BACKGROUND PATTERNS & COMPOSITION ============ */
@@ -1007,7 +1026,17 @@ async function exportZipBlob(){
 }
 // the project: fabric's JSON of the objects, and lmBackground — the background's settings (its layers), so a project,
 // the autosave and every undo step keep the background as it can still be edited (the artboard alone holds only its picture)
-function projectJSON(){ const o = canvas.toJSON(['isArtboard','isCurved','curved','__lmid','layerName']); o.lmBackground = _lastBg; return JSON.stringify(o); }
+/* The project (and every undo step) as JSON. The artboard's fill is the background drawn into a canvas over the
+   checkerboard: it is kept as its settings (lmBackground) and drawn again on loading, so no PNG of it is made for every
+   step, which would also read a picture back from a canvas each time (what browsers take for fingerprinting). */
+function projectJSON(){
+  const fill = artboardRect ? artboardRect.fill : null;
+  if(artboardRect) artboardRect.fill = '';
+  try {
+    const o = canvas.toJSON(['isArtboard','isCurved','curved','__lmid','layerName']); o.lmBackground = _lastBg;
+    return JSON.stringify(o);
+  } finally { if(artboardRect) artboardRect.fill = fill; }
+}
 function savedBackground(json){ try { const o = typeof json === 'string' ? JSON.parse(json) : json; return o && o.lmBackground; } catch(e){ return null; } }
 // after a project or an undo step is loaded: its background again (an older project without one keeps the current)
 function restoreBackground(json){ const bg = savedBackground(json); if(bg){ recomposeBackground(bg); emit('background', JSON.parse(JSON.stringify(_lastBg))); } }
@@ -1086,10 +1115,12 @@ function snapshot(){
     emit('history', { canUndo: hidx>0, canRedo: hidx<history.length-1 });
   }, 250);
 }
-function reacquireArtboard(){
+// keep: the fill to show until the background is drawn again (a project or a step saved without the artboard's picture)
+function reacquireArtboard(keep){
   const found = canvas.getObjects().find(o => o.isArtboard);
   if(found){ artboardRect = found; }
   else if(artboardRect){ canvas.add(artboardRect); }
+  if(artboardRect && !artboardRect.fill) artboardRect.set('fill', keep || makeCheckerPattern());
   if(artboardRect){
     artboardRect.set({ selectable:false, evented:false, hoverCursor:'default' });
     if(!artboardRect.stroke) artboardRect.set('stroke','rgba(130,140,160,.7)');
@@ -1099,7 +1130,8 @@ function reacquireArtboard(){
 }
 function restoreState(json){
   restoring = true;
-  canvas.loadFromJSON(json, () => { reacquireArtboard(); const ow=W, oh=H; adoptArtboardSize(); restoreBackground(json); tagLoaded(); if(W!==ow || H!==oh) sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); restoring=false; emit('history', { canUndo: hidx>0, canRedo: hidx<history.length-1 }); fitArtboard(); });
+  const keep = artboardRect ? artboardRect.fill : null;   // the same background, mostly: no blink while it is drawn again
+  canvas.loadFromJSON(json, () => { reacquireArtboard(keep); const ow=W, oh=H; adoptArtboardSize(); restoreBackground(json); tagLoaded(); if(W!==ow || H!==oh) sizeCanvas(); canvas.requestRenderAll(); announceLayers(); announceSelection(); restoring=false; emit('history', { canUndo: hidx>0, canRedo: hidx<history.length-1 }); fitArtboard(); });
 }
 // the current state becomes the start of the history (nothing to undo yet): for a page once its first content is in
 function resetHistory(){ clearTimeout(snapTimer); history = [projectJSON()]; hidx = 0; emit('history', { canUndo:false, canRedo:false }); }
@@ -1292,7 +1324,7 @@ const api = {
   iconCategories:()=>ICON_CATEGORIES.map(c=>({id:c.id})), addIcon,
   styledIcons:()=>STYLED_ICONS.slice(), addStyledIcon:buildBadge,
   // templates
-  templates:()=>TEMPLATES.map(t=>({id:t.id, key:t.key})), templateThumb, applyTemplate,
+  templates:()=>TEMPLATES.map(t=>({id:t.id, key:t.key})), templateThumb, drawTemplateThumb, applyTemplate,
   // fonts
   fonts:fontList, addFont,
   // selection + style

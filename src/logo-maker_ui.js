@@ -119,14 +119,27 @@ function start(opts) {
       return b;
     }));
   }
+  // the ready-made logos: their cards at once, their pictures when their section is first opened (nothing to fetch and
+  // draw before that); each picture is drawn into the card's own canvas (twice the pixels on a sharp screen)
   function renderTemplates() {
-    $("tplGrid").replaceChildren(...LM.templates().map(t => {
-      const col = piece("logo-card"), name = col.querySelector(".tpl-name");
+    const px = Math.round(80 * Math.min(2, Math.max(1, window.devicePixelRatio || 1)));
+    const cards = LM.templates().map(t => {
+      const col = piece("logo-card"), name = col.querySelector(".tpl-name"), pic = col.querySelector(".tpl-img");
       name.dataset.i18n = t.key; name.textContent = T(t.key);
-      LM.templateThumb(t.id).then(src => { col.querySelector(".tpl-img").src = src; }).catch(() => {});
+      pic.width = pic.height = px;
       col.querySelector(".tpl-card").onclick = () => LM.applyTemplate(t.id);
-      return col;
-    }));
+      return { col, pic, id: t.id };
+    });
+    $("tplGrid").replaceChildren(...cards.map(c => c.col));
+    const sec = $("tplGrid").closest("details");
+    let drawn = false;
+    const draw = () => {
+      if (drawn || (sec && !sec.open)) return;
+      drawn = true;
+      cards.forEach(c => LM.drawTemplateThumb(c.id, c.pic).catch(() => {}));
+    };
+    if (sec) sec.addEventListener("toggle", draw);
+    draw();
   }
 
   /* ---------- text and font: the site's shared block (src/shared/text-font.js) ----------

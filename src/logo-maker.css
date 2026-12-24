@@ -42,8 +42,9 @@
 [data-ol-app="logo-maker"] input[type=range] { touch-action: pan-y; }   /* scrolling passes through; a sideways drag changes the value */
 
 /* shapes and icons: grids of equal buttons */
-.lm-shapes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
-.shape-btn { font-size: 1.25rem; }
+/* five to a row on any screen: on a narrow phone (280 points) the buttons get narrower, not the row wider than the card */
+.lm-shapes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.shape-btn { font-size: 1.25rem; padding-inline: 0; }
 .icon-lib-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .icon-lib-grid .btn { width: 100%; }
 .icon-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; max-height: 340px; overflow-y: auto; }

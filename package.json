@@ -32,12 +32,19 @@
   },
   "keywords": [
     "openlibs",
-    "esm",
     "browser",
-    "bootstrap",
-    "i18n",
+    "esm",
     "logo",
-    "maker"
+    "logo-maker",
+    "logo-design",
+    "fabricjs",
+    "icons",
+    "curved-text",
+    "branding",
+    "svg",
+    "png",
+    "bootstrap",
+    "i18n"
   ],
   "license": "MIT",
   "author": {

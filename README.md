@@ -6,6 +6,13 @@
 
 [Live app](https://openlibs.dev/en/app/logo-maker/) · [Documentation](https://openlibs.dev/en/lib/logo-maker/) · [Demo page](demo/index.html) · [npm](https://www.npmjs.com/package/@openlibsdev/logo-maker) · [All OpenLibs libraries](https://openlibs.dev/en/lib/)
 
+<a href="https://openlibs.dev/en/app/logo-maker/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenLibsDev/logo-maker/main/.github/screenshots/dark.png">
+    <img src="https://raw.githubusercontent.com/OpenLibsDev/logo-maker/main/.github/screenshots/light.png" alt="Logo maker: the app" width="880">
+  </picture>
+</a>
+
 `@openlibsdev/logo-maker` is the code of the free [Logo maker](https://openlibs.dev/en/app/logo-maker/) app on OpenLibs, in two parts:
 
 - **the library** — `import LogoMaker from "@openlibsdev/logo-maker"`: an ES module with no interface and no texts, for your own UI;

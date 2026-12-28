@@ -1167,7 +1167,11 @@ function rebuildCurved(g, overrides){
 
 /* ============ TEXT REMEASURE (font loading) ============ */
 function fitTextWidthObj(o){
-  o.dirty = true; if(o.initDimensions) o.initDimensions(); o.setCoords(); fitTextWidth(o);
+  o.dirty = true; if(o.initDimensions) o.initDimensions(); o.setCoords();
+  /* a text in a group or in the selection (a ready-made logo is added selected): its left and top are the group's, not
+     the artboard's, so the centering below would send it off to the right; it is only measured again */
+  if(o.group) return;
+  fitTextWidth(o);
   const b = o.getBoundingRect(true, true);
   if(b.left < -1 || b.left + b.width > W + 1){ o.set({ originX:'center', left: W/2 }); o.setCoords(); }
 }

@@ -10,7 +10,7 @@ body:
     attributes:
       label: Version
       description: The version of @openlibsdev/logo-maker, or "the app on openlibs.dev"
-      placeholder: "1.1.0"
+      placeholder: "1.1.1"
     validations:
       required: true
   - type: input

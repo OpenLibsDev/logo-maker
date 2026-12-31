@@ -53,7 +53,7 @@ Without a build step:
 
 ```html
 <script type="module">
-  import LogoMaker from "https://cdn.jsdelivr.net/npm/@openlibsdev/logo-maker@1.1.0/+esm";
+  import LogoMaker from "https://cdn.jsdelivr.net/npm/@openlibsdev/logo-maker@1.1.1/+esm";
 </script>
 ```
 
@@ -219,20 +219,20 @@ The whole app in a page of yours: Bootstrap 5.3 for the look, an import map for 
   <script type="importmap">
   {
     "imports": {
-      "@openlibsdev/logo-maker": "https://cdn.jsdelivr.net/npm/@openlibsdev/logo-maker@1.1.0/src/logo-maker.js",
-      "@openlibsdev/logo-maker/ui": "https://cdn.jsdelivr.net/npm/@openlibsdev/logo-maker@1.1.0/src/logo-maker_ui.js",
-      "@openlibsdev/logo-maker/": "https://cdn.jsdelivr.net/npm/@openlibsdev/logo-maker@1.1.0/",
+      "@openlibsdev/logo-maker": "https://cdn.jsdelivr.net/npm/@openlibsdev/logo-maker@1.1.1/src/logo-maker.js",
+      "@openlibsdev/logo-maker/ui": "https://cdn.jsdelivr.net/npm/@openlibsdev/logo-maker@1.1.1/src/logo-maker_ui.js",
+      "@openlibsdev/logo-maker/": "https://cdn.jsdelivr.net/npm/@openlibsdev/logo-maker@1.1.1/",
       "@openlibsdev/font-forge": "https://cdn.jsdelivr.net/npm/@openlibsdev/font-forge@1.1.0/src/font-forge.js",
       "@openlibsdev/font-forge/ui": "https://cdn.jsdelivr.net/npm/@openlibsdev/font-forge@1.1.0/src/font-forge_ui.js",
       "@openlibsdev/font-forge/": "https://cdn.jsdelivr.net/npm/@openlibsdev/font-forge@1.1.0/",
       "@openlibsdev/image-forge": "https://cdn.jsdelivr.net/npm/@openlibsdev/image-forge@1.1.0/src/image-forge.js",
       "@openlibsdev/image-forge/ui": "https://cdn.jsdelivr.net/npm/@openlibsdev/image-forge@1.1.0/src/image-forge_ui.js",
       "@openlibsdev/image-forge/": "https://cdn.jsdelivr.net/npm/@openlibsdev/image-forge@1.1.0/",
-      "@openlibsdev/app-kit": "https://cdn.jsdelivr.net/npm/@openlibsdev/app-kit@1.0.0/src/app-kit/app-kit.js",
-      "@openlibsdev/app-kit/shared/": "https://cdn.jsdelivr.net/npm/@openlibsdev/app-kit@1.0.0/src/shared/",
-      "@openlibsdev/text-to-speech": "https://cdn.jsdelivr.net/npm/@openlibsdev/text-to-speech@1.0.0/src/text-to-speech.js",
-      "@openlibsdev/text-to-speech/ui": "https://cdn.jsdelivr.net/npm/@openlibsdev/text-to-speech@1.0.0/src/text-to-speech_ui.js",
-      "@openlibsdev/text-to-speech/": "https://cdn.jsdelivr.net/npm/@openlibsdev/text-to-speech@1.0.0/",
+      "@openlibsdev/app-kit": "https://cdn.jsdelivr.net/npm/@openlibsdev/app-kit@1.2.0/src/app-kit/app-kit.js",
+      "@openlibsdev/app-kit/shared/": "https://cdn.jsdelivr.net/npm/@openlibsdev/app-kit@1.2.0/src/shared/",
+      "@openlibsdev/text-to-speech": "https://cdn.jsdelivr.net/npm/@openlibsdev/text-to-speech@1.0.1/src/text-to-speech.js",
+      "@openlibsdev/text-to-speech/ui": "https://cdn.jsdelivr.net/npm/@openlibsdev/text-to-speech@1.0.1/src/text-to-speech_ui.js",
+      "@openlibsdev/text-to-speech/": "https://cdn.jsdelivr.net/npm/@openlibsdev/text-to-speech@1.0.1/",
       "@imagemagick/magick-wasm": "https://cdn.jsdelivr.net/npm/@imagemagick/magick-wasm@0.0.35/dist/index.js",
       "@imagemagick/magick-wasm/magick.wasm": "https://cdn.jsdelivr.net/npm/@imagemagick/magick-wasm@0.0.35/dist/magick.wasm",
       "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/+esm",

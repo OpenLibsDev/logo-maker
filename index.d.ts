@@ -1,4 +1,4 @@
-// Type definitions for @openlibsdev/logo-maker 1.1.0: the library (src/logo-maker.js).
+// Type definitions for @openlibsdev/logo-maker 1.1.1: the library (src/logo-maker.js).
 // Made from the library's own exports. Documentation: https://openlibs.dev/en/lib/logo-maker/
 
 /** Logo editor engine on Fabric.js: text, curved text, shapes, 200 000+ icons, templates, gradients and patterns, layers, undo, export to SVG, PNG, PDF and ZIP with all sizes. */

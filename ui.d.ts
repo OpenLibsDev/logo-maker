@@ -1,4 +1,4 @@
-// Type definitions for @openlibsdev/logo-maker 1.1.0: the app (src/logo-maker_ui.js) - the library and its interface.
+// Type definitions for @openlibsdev/logo-maker 1.1.1: the app (src/logo-maker_ui.js) - the library and its interface.
 // Documentation: https://openlibs.dev/en/lib/logo-maker/
 
 import LogoMaker from "./index.js";

@@ -1314,7 +1314,7 @@ function init(opts){
 }
 
 /* ============ PUBLIC API ============ */
-const APP = { name: "Logo-Maker", version: "1.1.0" };
+const APP = { name: "Logo-Maker", version: "1.1.1" };
 const api = {
   APP, init, on, off, setUrls, setDark, fitToScreen,
   // i18n

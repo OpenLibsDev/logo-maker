@@ -16,7 +16,7 @@
  * A classic worker script: no import / export. License: MIT. Part of @openlibsdev/app-kit (src/app-kit/offline-worker.js).
  */
 "use strict";
-const VERSION = "1.0.0";
+const VERSION = "1.2.0";
 const CACHE = "ol-offline-1";
 // a kept copy is found by its address alone: a CDN's "Vary" (esm.sh: User-Agent …) would hide it from the page's request
 const ANY = { ignoreVary: true };
